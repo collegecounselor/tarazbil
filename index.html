@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tarazbil_counseling</title>
+<meta name="claude:search" content="Лицейдің кәсіби бағдар беру сайты: хабарландырулар, алдағы іс-шаралар және оқушыларға арналған мүмкіндіктер (гранттар, олимпиадалар, жазғы мектептер). Оқушы санат бойынша сүзіп, іздеп, кеңес алу уақытын көре алады. Жоғарғы бөлігінде жол айрығындағы оқушы мен тауларды бейнелейтін иллюстрация бар. Мамандықтарды қызығушылық бойынша зерттеу бөлімі, Pioneer Academics түсіндірмесі, түлектермен кездесу афишалары мен кері байланыс сілтемелері бар. Консультацияға дейінгі MBTI және Гарднер тесттері, IELTS, SAT, AP, PSAT емтихандары туралы ақпарат. QS 2027 рейтингінің TOP 100 университеті елдер бойынша, IELTS пен SAT нәтижелері, шетел университеттерінің шақыртулары. Қазақ, орыс және ағылшын тілдерінде. Мектеп сайты, career guidance website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Inter:wght@400;500;600&display=swap&subset=cyrillic-ext" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a1a11);
+--ink:light-dark(#11241a,#eaf6ee);
+--soft:light-dark(#4b5f53,#a9c3b2);
+--sky:#17924f;
+--deep:light-dark(#0b5d38,#0a3a24);
+--pale:light-dark(#e5f5ea,#102a1c);
+--gold:#f5b800;
+--line:light-dark(#cfe6d7,#1f4630);
+--card:light-dark(#ffffff,#122a1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:800}
+h2{font-size:clamp(26px,3.4vw,38px);font-weight:800}
+h3{font-size:18px;font-weight:600}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+header .in{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:none}
+.logo{font:800 18px Montserrat,sans-serif;text-decoration:none;white-space:nowrap;display:flex;align-items:center;gap:10px;flex:none;margin-inline-end:12px}
+.logo img{flex:none;border-radius:50%;background:#fff}
+nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;font-size:15px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.14)}
+.lang{display:flex;gap:2px;background:rgba(255,255,255,.12);border-radius:999px;padding:3px;flex:none}
+.lang button{min-height:38px;min-width:44px;border:0;border-radius:999px;background:transparent;color:#fff;font:600 14px Inter,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--gold);color:#1d1600}
+.lang button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(max-width:1000px){.lang{margin-inline-start:auto}}
+
+@media(max-width:1000px){header .in{flex-wrap:wrap;gap:6px}nav{order:3;margin:0;width:100%;flex-wrap:wrap;overflow:visible}nav a{padding:8px 10px}}
+
+/* hero */
+.hero{background:var(--sky);color:#fff;padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,48px);align-items:end}
+.hero p{font-size:18px;max-width:34em;margin:16px 0 24px}
+.hero .txt{padding-bottom:clamp(28px,5vw,64px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--gold);color:#1d1600}
+.btn.o{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}}
+
+/* key strip */
+.strip{background:var(--deep);color:#fff;padding-block:20px}
+.strip .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.strip b{display:block;font:800 30px Montserrat,sans-serif;color:var(--gold)}
+.strip span{font-size:15px;opacity:.9}
+
+/* controls */
+.head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:24px}
+.head p{margin:6px 0 0;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#fff}
+.chip:focus-visible,.btn:focus-visible,input:focus-visible,nav a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input[type=search]{min-height:44px;font-size:16px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);width:min(320px,100%)}
+
+/* announcements */
+.ann{display:grid;gap:12px}
+.a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;padding:18px 20px;border-radius:14px;background:var(--card);border:1.5px solid var(--line)}
+.a.pin{border-color:var(--gold);background:light-dark(#fff8e0,#2a2408)}
+.a time{font:600 14px Inter,sans-serif;color:var(--soft);white-space:nowrap}
+.a h3{margin:4px 0 6px}
+.a p{margin:0;color:var(--soft)}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--pale);color:var(--deep)}
+:root[data-theme=dark] .tag{color:#8fe3b0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tag{color:#8fe3b0}}
+.dot{width:12px;height:12px;border-radius:50%;background:var(--sky);margin-top:8px}
+.a.pin .dot{background:var(--gold)}
+.empty{padding:24px;color:var(--soft);text-align:center;border:1.5px dashed var(--line);border-radius:14px}
+
+/* events */
+.ev-sec{background:var(--pale)}
+.ev{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.e{display:grid;grid-template-columns:76px minmax(0,1fr);gap:16px;background:var(--card);border-radius:16px;padding:18px}
+.cal{background:var(--deep);color:#fff;border-radius:12px;text-align:center;padding:10px 4px;align-self:start}
+.cal b{display:block;font:800 30px/1 Montserrat,sans-serif}
+.cal span{font-size:13px}
+.e p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.e .meta{font-size:14px;margin-top:10px;color:var(--ink)}
+.soon{color:#b07d00;font-weight:600}
+:root[data-theme=dark] .soon{color:var(--gold)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .soon{color:var(--gold)}}
+.e.past{opacity:.85}
+.gone{color:var(--soft);font-weight:600}
+.e .pic{grid-column:1/-1;display:block}
+.e img{width:100%;height:auto;border-radius:10px;display:block}
+.lnk{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;margin-inline-end:14px;font-weight:600;color:var(--sky);text-decoration-thickness:2px;text-underline-offset:3px}
+.ev{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+
+/* opportunities */
+.op{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.o{display:flex;flex-direction:column;gap:8px;padding:20px;border-radius:16px;border:1.5px solid var(--line);background:var(--card)}
+.o p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.o .dl{font-size:14px;font-weight:600}
+.o .dl.hot{color:#c0392b}
+:root[data-theme=dark] .o .dl.hot{color:#ff8a7a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .o .dl.hot{color:#ff8a7a}}
+.o .who{font-size:14px;color:var(--soft)}
+
+/* about */
+.about{background:var(--deep);color:#fff}
+.about .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.about p{opacity:.92}
+.steps{display:grid;gap:10px;margin-top:20px}
+.st{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:start}
+.st i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#1d1600;display:grid;place-items:center;font-weight:800}
+.st b{display:block}
+.st span{font-size:15px;opacity:.85}
+.box{background:rgba(255,255,255,.08);border-radius:16px;padding:24px}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;margin:16px 0 0}
+dt{opacity:.75}
+dd{margin:0;font-weight:600}
+.blank{border-bottom:1.5px dashed rgba(255,255,255,.55);color:rgba(255,255,255,.6);font-weight:400}
+@media(max-width:760px){.about .in{grid-template-columns:minmax(0,1fr)}}
+
+.pio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);padding:clamp(20px,3vw,36px);border-radius:20px;background:var(--deep);color:#fff}
+.pio .tag{background:var(--gold);color:#1d1600}
+.pio h3.big{font-size:clamp(26px,3vw,36px);font-weight:800;margin:12px 0}
+.pio p{opacity:.93}
+.pio .lnk{color:#fff}
+.pio .note{color:#d3eadc}
+.pgrid{display:grid;gap:12px}
+.pgrid div{background:rgba(255,255,255,.08);border-radius:12px;padding:14px 16px}
+.pgrid b{display:block;color:var(--gold);margin-bottom:4px}
+.pgrid span{font-size:15px}
+@media(max-width:820px){.pio{grid-template-columns:minmax(0,1fr)}}
+.car{background:var(--pale)}
+.path{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:28px}
+.pa{background:var(--card);border-radius:14px;padding:16px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;text-decoration:none}
+.pa i{font-style:normal;width:40px;height:40px;border-radius:50%;background:var(--sky);color:#fff;display:grid;place-items:center;font-weight:800}
+.pa b{display:block}.pa span{font-size:14px;color:var(--soft)}
+.quiz{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;justify-content:space-between;margin-bottom:18px}
+.quiz .sub{margin:4px 0 12px;color:var(--soft)}
+.prof{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;align-items:start}
+.pr{background:var(--card);border-radius:14px;padding:16px;border:2px solid transparent;display:flex;flex-direction:column;gap:6px}
+.pr.m{border-color:var(--gold)}
+.pr p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.pr .unt{font-size:14px}.pr .unt b{color:var(--deep)}
+:root[data-theme=dark] .pr .unt b{color:#8fe3b0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pr .unt b{color:#8fe3b0}}
+ .pr details{margin-top:6px;border-top:1px solid var(--line);padding-top:6px}
+.pr summary{cursor:pointer;min-height:40px;display:flex;align-items:center;font-weight:600;color:var(--sky)}
+.pr summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pr h4{margin:10px 0 4px;font:600 14px Inter,sans-serif}
+.pr ul{margin:0;padding-inline-start:18px;font-size:15px;color:var(--soft)}
+.pr .pc{display:grid;grid-template-columns:minmax(0,1fr);gap:2px}
+.plus{color:#17924f}.minus{color:#c0392b}
+:root[data-theme=dark] .minus{color:#ff8a7a}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .minus{color:#ff8a7a}}
+.pr .fit{font-size:13px;font-weight:600;color:#b07d00}
+.tests{background:var(--deep);color:#fff}
+.tests .in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.tests p{opacity:.93;font-size:17px}
+.tsteps{margin:18px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:10px}
+.tsteps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center}
+.tsteps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--gold);color:#1d1600;display:grid;place-items:center;font-weight:800}
+.tcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.tc{background:var(--card);color:var(--ink);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.tc p{margin:0;color:var(--soft);font-size:15px;opacity:1;flex:1}
+.tc h3{font-size:20px}
+.tico{width:56px;height:56px;border-radius:16px;background:var(--gold);color:#1d1600;display:grid;place-items:center;font:800 24px Montserrat,sans-serif}
+.tmeta{font-size:14px;font-weight:600;color:var(--sky)}
+.tc .btn{justify-content:center;gap:8px}
+.host{font-size:13px;color:var(--soft);text-align:center}
+@media(max-width:820px){.tests .in{grid-template-columns:minmax(0,1fr)}}
+.here{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:999px;background:var(--gold);color:#1d1600;font-weight:600}
+.xgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.xc{border:1.5px solid var(--line);border-radius:16px;padding:20px;background:var(--card);display:flex;flex-direction:column;gap:8px}
+.xc h3{font-size:24px;font-weight:800;color:var(--sky)}
+.xc p{margin:0;color:var(--soft);font-size:15px;flex:1}
+.xw{font-size:14px;font-weight:600}
+.xnext{border-color:var(--gold);background:light-dark(#fff8e0,#2a2408)}
+.res{background:var(--bg)}
+.exams{background:var(--pale)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px;margin-bottom:24px}
+.kp{background:var(--deep);color:#fff;border-radius:16px;padding:16px 18px}
+.kp b{display:block;font:800 clamp(30px,4vw,42px)/1.05 Montserrat,sans-serif;color:var(--gold)}
+.kp span{font-size:14px;opacity:.9}
+.kp i{font-style:normal;font-size:13px;opacity:.75;display:block;margin-top:4px}
+.rgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+@media(max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+.rbox{border:1.5px solid var(--line);border-radius:18px;padding:20px;background:var(--card)}
+.rbox .sub{color:var(--soft);margin:4px 0 12px}
+.legend{display:flex;gap:16px;font-size:14px;margin:10px 0 6px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:-1px}
+.la::before{background:#9fcdb0}.lb::before{background:var(--sky)}
+.br{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:4px 12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.br .lab{font-size:14px;font-weight:600;grid-row:span 2}
+.bt{display:flex;align-items:center;gap:8px;font-size:13px}
+.bt i{display:block;height:12px;border-radius:4px;background:#9fcdb0;min-width:3px}
+.bt.b i{background:var(--sky)}
+.bt.b b{color:var(--sky)}
+.offers{width:100%;border-collapse:collapse;font-size:15px}
+.offers th{text-align:start;font-size:13px;color:var(--soft);font-weight:600;padding:6px 8px;border-bottom:1.5px solid var(--line)}
+.offers td{padding:8px;border-bottom:1px solid var(--line)}
+.offers td:last-child{font-weight:600}
+.full{color:var(--sky)}
+.ach{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.ach li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center}
+.ach b{font:800 26px Montserrat,sans-serif;color:var(--sky);text-align:center}
+.unis{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.unis span{padding:8px 14px;border-radius:999px;background:var(--pale);font-weight:600;font-size:14px}
+.pastw{margin-top:28px}
+.pastw summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:700 20px Montserrat,sans-serif}
+.pastw summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pl{display:grid;gap:8px;margin-top:8px}
+.pr2{display:grid;grid-template-columns:90px minmax(0,1fr);gap:12px;background:var(--card);border-radius:12px;padding:12px 14px}
+.pr2 time{font-weight:700;color:var(--soft);font-size:14px}
+.pr2 h4{margin:0;font:600 16px Inter,sans-serif}
+.pr2 p{margin:2px 0 0;color:var(--soft);font-size:14px}
+.pr2 .lnk{min-height:32px;margin-top:2px}
+.ceeb{margin:18px 0 0;padding:12px 16px;border-radius:12px;background:var(--pale);font-size:16px}
+.dolist{margin:10px 0 0;padding-inline-start:20px;display:grid;gap:4px;opacity:.92}
+.qs{background:var(--bg)}
+.qsg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;align-items:start}
+.qc{border:1.5px solid var(--line);border-radius:16px;background:var(--card);padding:16px 18px}
+.qc h3{display:flex;justify-content:space-between;gap:8px;align-items:baseline;margin-bottom:8px}
+.qc h3 small{font:600 14px Inter,sans-serif;color:var(--soft)}
+.qc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.qc li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:center;padding:5px 0;border-top:1px solid var(--line);font-size:15px}
+.qc li:first-child{border-top:0}
+.qr{font:800 14px Montserrat,sans-serif;text-align:center;border-radius:8px;padding:4px 0;background:var(--pale);color:var(--deep)}
+.qr.top{background:var(--gold);color:#1d1600}
+:root[data-theme=dark] .qr:not(.top){color:#8fe3b0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .qr:not(.top){color:#8fe3b0}}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+footer{background:#072a19;color:#d3eadc;font-size:14px}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media(max-width:480px){header .in{padding:8px 10px}nav{gap:0}.logo{font-size:15px;gap:8px;margin:0}.logo img{width:30px;height:30px}.lang button{min-width:36px;min-height:34px;font-size:13px}nav{flex-wrap:nowrap;overflow-x:auto;justify-content:space-between}nav a{font-size:13px;padding:8px 5px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="in">
+    <a class="logo" href="#top"><img src="logo.png" width="34" height="34" alt="Білім-Инновация лицейі">tarazbil_counseling</a>
+    <nav class="scroll" aria-label="Бөлімдер">
+      <a data-i="i1" href="#events">Іс-шаралар</a>
+      <a data-i="i3" href="#careers">Мамандықтар</a>
+      <a data-i="u1" href="#qs">Университеттер</a>
+      <a data-i="n6" href="#tests">Тесттер</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Тіл / Язык / Language"><button data-l="kk">KZ</button><button data-l="ru">RU</button><button data-l="en">EN</button></div>
+  </div>
+</header>
+
+<section class="hero band" id="top">
+  <div class="in">
+    <div class="txt">
+      <h1 data-i="i5">Қазақстан және шетел университетіне сапалы дайындалайық</h1>
+      <p data-i="i6">Лицей үшін әр оқушымыздың сапалы университетке дайындалуы маңызды. tarazbil_counseling осы жолда көмекші: емтихандар, мүмкіндіктер, іс-шаралар және университетке дайындық бір жерде.</p>
+      <div class="btns">
+        <a data-i="i7" class="btn" href="#opportunities">Мүмкіндіктерді көру</a>
+        <a data-i="i8" class="btn o" href="https://t.me/akbar_inayatullayev" target="_blank" rel="noopener">Кеңеске жазылу</a>
+      </div>
+    </div>
+    <svg viewBox="0 0 600 420" role="img" aria-label="Тау етегіндегі жол айрығында тұрған оқушы, бағыттағыштарда мамандық атаулары">
+      <defs>
+        <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe27a"/><stop offset="1" stop-color="#f5b800"/></linearGradient>
+        <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e3b8"/><stop offset="1" stop-color="#e6cf8f"/></linearGradient>
+      </defs>
+      <circle cx="455" cy="110" r="62" fill="url(#sun)"/>
+      <path d="M0 250 L90 170 L160 215 L250 130 L340 205 L420 150 L520 220 L600 175 V420 H0Z" fill="#7fd39f"/>
+      <path d="M250 130 L275 152 L262 150 L250 140 L238 152 L226 150Z" fill="#fff" opacity=".85"/>
+      <path d="M420 150 L440 166 L428 165 L420 158 L410 168 L400 166Z" fill="#fff" opacity=".85"/>
+      <path d="M0 290 L120 225 L230 275 L340 230 L470 280 L600 240 V420 H0Z" fill="#3aa66a"/>
+      <path d="M0 330 C140 300 300 320 600 300 V420 H0Z" fill="#0b5d38"/>
+      <path d="M260 420 C285 380 298 352 300 330 C302 352 315 380 340 420Z" fill="url(#road)"/>
+      <path d="M300 330 C260 316 190 312 90 318 L96 330 C190 326 262 330 296 340Z" fill="url(#road)"/>
+      <path d="M300 330 C340 316 410 312 510 318 L504 330 C410 326 338 330 304 340Z" fill="url(#road)"/>
+      <path d="M300 330 C302 300 306 280 312 262 L318 264 C312 284 308 304 306 332Z" fill="url(#road)"/>
+      <!-- signpost -->
+      <ellipse cx="370" cy="345" rx="34" ry="6" fill="#0a3a24" opacity=".35"/>
+      <rect x="366" y="170" width="8" height="176" rx="2" fill="#7a4a1e"/>
+      <rect x="370" y="170" width="4" height="176" fill="#5c3614"/>
+      <g font-family="Montserrat,Inter,sans-serif" font-weight="600" font-size="14">
+        <path d="M374 178 H470 L486 192 L470 206 H374Z" fill="#fff"/><text data-i="i9" x="384" y="197" fill="#0a3a24">Медицина</text>
+        <path d="M366 214 H272 L256 228 L272 242 H366Z" fill="#f5b800"/><text x="282" y="233" fill="#1d1600">IT</text>
+        <path d="M374 250 H478 L494 264 L478 278 H374Z" fill="#fff"/><text data-i="i10" x="384" y="269" fill="#0a3a24">Инженерия</text>
+        <path d="M366 286 H254 L238 300 L254 314 H366Z" fill="#fff"/><text data-i="i11" x="262" y="305" fill="#0a3a24">Педагогика</text>
+      </g>
+      <!-- student -->
+      <ellipse cx="300" cy="392" rx="30" ry="6" fill="#0a3a24" opacity=".35"/>
+      <path d="M288 352 L284 390 H294 L300 360 L306 390 H316 L312 352Z" fill="#11241a"/>
+      <path d="M282 300 C282 290 290 284 300 284 C310 284 318 290 318 300 L316 356 H284Z" fill="#ffffff"/>
+      <path d="M300 284 C310 284 318 290 318 300 L316 356 H300Z" fill="#dcefe3"/>
+      <rect x="284" y="296" width="14" height="40" rx="5" fill="#f5b800"/>
+      <circle cx="300" cy="268" r="15" fill="#c98b5e"/>
+      <path d="M285 266 C285 252 315 250 315 264 C308 258 296 258 285 266Z" fill="#2b1a10"/>
+      <!-- birds -->
+      <path d="M120 90 q8 -8 16 0 q8 -8 16 0" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M180 60 q6 -6 12 0 q6 -6 12 0" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    </svg>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="in" id="stats"></div>
+</section>
+
+<section class="band" id="announcements">
+  <div class="in">
+    <div class="head">
+      <div><h2 data-i="i12">Хабарландырулар</h2><p data-i="i13">Маңызды жаңалықтар мен ескертулер</p></div>
+      <input type="search" id="q" placeholder="Іздеу…" aria-label="Хабарландырулардан іздеу">
+    </div>
+    <div class="chips" id="annChips" style="margin-bottom:16px"></div>
+    <div class="ann" id="annList"></div>
+    
+  </div>
+</section>
+
+<section class="band ev-sec" id="events">
+  <div class="in">
+    <div class="head">
+      <div><h2 data-i="i14">Іс-шаралар</h2><p data-i="i15">Алдағы кездесулер, турлар мен тренингтер</p></div>
+      <div class="chips" id="evChips"></div>
+    </div>
+    <div class="ev" id="evList"></div>
+    <details class="pastw" id="pastW"><summary><span data-i="ph">Өткен іс-шаралар</span> <span id="pastN" style="margin-inline-start:8px;color:var(--soft);font-size:16px"></span></summary><div class="pl" id="evPast"></div></details>
+    
+  </div>
+</section>
+
+<section class="band tests" id="tests">
+  <div class="in">
+    <div class="tl">
+      <h2 data-i="th">Консультацияға дейін екі тест тапсыр</h2>
+      <p data-i="tp">Мамандық таңдау консультациясына жазылмас бұрын осы екі тестті тапсырып, нәтижесін скриншот етіп ала кел. Нәтиже бойынша саған сай мамандықтар мен ЖОО-ларды бірге талдаймыз.</p>
+      <ol class="tsteps">
+        <li><span data-i="ts1">MBTI тестін тапсыр</span></li>
+        <li><span data-i="ts2">Гарднер тестін тапсыр</span></li>
+        <li><span data-i="ts3">Екі нәтиженің скриншотын сақта</span></li>
+        <li><span data-i="ts4">Консультацияға жазылып, нәтижені ала кел</span></li>
+      </ol>
+    </div>
+    <div class="tcards">
+      <article class="tc">
+        <div class="tico">16</div>
+        <h3 data-i="mbtit">MBTI: 16 тұлға типі</h3>
+        <p data-i="mbtix">Мінезіңді 4 өлшем бойынша анықтайды: энергияны қайдан аласың (экстраверт не интроверт), ақпаратты қалай қабылдайсың, шешімді қалай қабылдайсың, өмірді қалай ұйымдастырасың. Нәтижеде 16 типтің бірі шығады, мысалы INTJ немесе ENFP, және саған сай жұмыс ортасы көрсетіледі.</p>
+        <div data-i="mbtim" class="tmeta">Тегін, шамамен 10–12 минут, орыс тілінде</div>
+        <a class="btn" href="https://www.16personalities.com/ru/tipy-lichnosti" target="_blank" rel="noopener"><span data-i="mbtib">Тестті тапсыру</span> <span aria-hidden="true">→</span></a>
+        <div class="host">16personalities.com</div>
+      </article>
+      <article class="tc">
+        <div class="tico">9</div>
+        <h3 data-i="gardt">Гарднер: 9 интеллект түрі</h3>
+        <p data-i="gardx">Говард Гарднер теориясы бойынша әр адамның бірнеше интеллекті бар: лингвистикалық, логикалық-математикалық, кеңістіктік, музыкалық, дене-кинестетикалық, тұлғааралық, ішкі тұлғалық, натуралистік және экзистенциалдық. Тест қай күштеріңнің басым екенін көрсетеді.</p>
+        <div data-i="gardm" class="tmeta">Тегін, онлайн, орыс тілінде</div>
+        <a class="btn" href="https://www.idrlabs.com/ru/multiple-intelligences/test.php" target="_blank" rel="noopener"><span data-i="gardb">Тестті тапсыру</span> <span aria-hidden="true">→</span></a>
+        <div class="host">idrlabs.com</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band car" id="careers">
+  <div class="in">
+    <div class="head">
+      <div><h2 data-i="i29">Мамандықтарды зерттеу</h2><p data-i="i30">Өзіңді таны, мамандықпен таныс, ҰБТ пәндері мен ЖОО-ны таңда</p></div>
+      <a data-i="i31" class="btn" href="https://eduser.app" target="_blank" rel="noopener">eduser.app-та толық зерттеу →</a>
+    </div>
+    <div class="path" id="path"></div>
+    <div class="quiz">
+      <div>
+        <h3 data-i="i32">Саған не ұнайды?</h3>
+        <p data-i="i33" class="sub">Бірнешеуін таңда. Төмендегі мамандықтар саған сай келуі бойынша реттеледі.</p>
+        <div class="chips" id="intChips"></div>
+      </div>
+      <input type="search" id="pq" placeholder="Мамандықты іздеу…" aria-label="Мамандықты іздеу">
+    </div>
+    <div class="chips" id="fChips" style="margin-bottom:10px"></div>
+    <p class="sub" id="pcount" style="margin:0 0 12px;color:var(--soft)"></p>
+    <div class="prof" id="profList"></div>
+    <p data-i="i34" class="note">ҰБТ бейіндік пәндері жалпы бағыт ретінде берілген. Құжат тапсырар алдында ресми тізімді (testcenter.kz) немесе eduser.app сайтын тексеріңдер. ЖОО-лар, өту балдары, профтест және ҰБТ-ға дайындық курстары eduser.app сайтында.</p>
+  </div>
+</section>
+
+<section class="band qs" id="qs">
+  <div class="in">
+    <div class="head">
+      <div><h2 data-i="qh">QS TOP 100 университеттері</h2><p data-i="qp">Әлемнің үздік 100 университеті елдер бойынша. Елді таңда немесе атауы бойынша ізде.</p></div>
+      <input type="search" id="qq" placeholder="Университетті іздеу…" aria-label="Университетті іздеу">
+    </div>
+    <div class="chips" id="qsChips" style="margin-bottom:18px"></div>
+    <div class="qsg" id="qsList"></div>
+    <p data-i="qn" class="note">Дереккөз: QS World University Rankings 2027 (2026 жылғы маусымда жарияланды). Бір орынды бөліскен университеттер «=» белгісімен берілген.</p>
+  </div>
+</section>
+
+<section class="band res" id="results">
+  <div class="in">
+    <div class="head">
+      <div><h2 data-i="rh">Нәтижелеріміз</h2><p data-i="rp">Лицей оқушыларының халықаралық емтихандардағы және шетел университеттеріне түсудегі жетістіктері</p></div>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="rgrid">
+      <div class="rbox">
+        <h3 data-i="rch">IELTS және SAT: екі оқу жылын салыстыру</h3>
+        <div class="legend"><span class="la">2025–2026</span><span class="lb">2026–2027</span></div>
+        <div id="bars"></div>
+        <p data-i="rcn" class="note">2026–2027 оқу жылы: бірінші тоқсанның қорытындысы.</p>
+      </div>
+      <div class="rbox">
+        <h3 data-i="roh">Шетелдік университеттердің шақыртулары</h3>
+        <p data-i="rop" class="sub">2025–2026 оқу жылында түлектеріміз алған шақыртулар мен гранттар</p>
+        <div class="scroll"><table class="offers" id="offers"><thead><tr><th data-i="c1">Университет</th><th data-i="c2">Ел</th><th data-i="c3">Қаржыландыру</th></tr></thead><tbody></tbody></table></div>
+        <h3 data-i="rgh" style="margin-top:22px">Халықаралық бағдарламалар</h3>
+        <ul class="ach" id="ach"></ul>
+      </div>
+    </div>
+    <h3 data-i="ruh" style="margin-top:28px">Бізде болған университеттер</h3>
+    <div class="unis" id="unis"></div>
+  </div>
+</section>
+
+<section class="band exams" id="exams">
+  <div class="in">
+    <div class="head">
+      <div><h2 data-i="eh">Халықаралық емтихандар</h2><p data-i="ep">IELTS, SAT, AP және PSAT емтихандарын өз лицейімізде тапсыруға болады</p></div>
+      <span data-i="eb" class="here">Біздің лицейде тапсыруға болады</span>
+    </div>
+    <div class="xgrid">
+      <article class="xc">
+        <h3>IELTS</h3>
+        <p data-i="ieltsx">Ағылшын тілін білуді растайтын халықаралық емтихан. Тыңдау, оқу, жазу және сөйлеу бөлімдері бар, балл 0-ден 9-ға дейін. Шетелдік және көптеген қазақстандық ЖОО-лар талап етеді. Нәтиже 2 жыл жарамды.</p>
+        <div data-i="ieltsw" class="xw">Кімге: шетелде немесе ағылшын тілінде оқығысы келетіндерге</div>
+      </article>
+      <article class="xc">
+        <h3>SAT</h3>
+        <p data-i="satx">АҚШ университеттеріне түсуге арналған стандартталған емтихан. Екі бөлім: математика және оқу мен жазу. Компьютерде тапсырылады, балл 400-ден 1600-ге дейін.</p>
+        <div data-i="satw" class="xw">Кімге: АҚШ және басқа шетел ЖОО-ларына түсушілерге</div>
+      </article>
+      <article class="xc">
+        <h3>AP (Advanced Placement)</h3>
+        <p data-i="apx">College Board ұйымының пәндік емтихандары: математика, физика, химия, биология, экономика, информатика және т.б. Балл 1-ден 5-ке дейін. Жоғары балл шетелдік ЖОО-ға түсуде артықшылық береді, кейбір университеттер кредит ретінде есептейді. Әдетте мамыр айында өтеді.</p>
+        <div data-i="apw" class="xw">Кімге: күшті пәндерін дәлелдегісі келетіндерге</div>
+      </article>
+      <article class="xc xnext">
+        <h3>PSAT</h3>
+        <p data-i="psatx">SAT-тың дайындық нұсқасы. Құрылымы SAT-қа ұқсас, деңгейіңді ерте білуге және SAT-қа дайындықты жоспарлауға көмектеседі.</p>
+        <div data-i="psatw" class="xw">Келесі тапсыру: 2027 жылғы наурыз. Қазандағы PSAT өтіп кетті.</div>
+      </article>
+    </div>
+    <p data-i="ceeb" class="ceeb">Лицейдің CEEB коды: <b>777126</b>. SAT пен AP нәтижесін мектепке жіберу үшін тіркелгенде осы кодты көрсетіңдер.</p>
+    <p data-i="en" class="note">Күндері, тіркелу және төлем туралы кәсіби бағдар берушіден сұраңыз.</p>
+  </div>
+</section>
+
+<section class="band" id="opportunities">
+  <div class="in">
+    <div class="head">
+      <div><h2 data-i="i16">Мүмкіндіктер</h2><p data-i="i17">Гранттар, олимпиадалар, жазғы мектептер, волонтерлік</p></div>
+    </div>
+    <article class="pio" id="pioneer">
+      <div>
+        <span data-i="i18" class="tag">Онлайн зерттеу · 9–12-сынып</span>
+        <h3 class="big">Pioneer Academics</h3>
+        <p data-i="i19">Pioneer Academics — мектеп оқушыларына арналған халықаралық онлайн ғылыми-зерттеу бағдарламасы. Оқушы АҚШ пен әлемдегі университет профессорымен жеке (1:1) жұмыс істеп, университет деңгейіндегі өз ғылыми мақаласын жазады. Бағдарлама толық онлайн өтеді, сондықтан Тараздан да қатысуға болады.</p>
+        <p data-i="i20">Бұл шетелдің үздік университеттеріне түскісі келетін оқушы үшін портфолиодағы ең күшті жетістіктердің бірі: нақты зерттеу тәжірибесі, профессордың бағасы және колледж кредиті.</p>
+        <a class="btn" href="https://pioneeracademics.com" target="_blank" rel="noopener">pioneeracademics.com</a>
+        <a data-i="i21" class="lnk" href="https://pioneeracademics.com/pioneer-research-institute/admission" target="_blank" rel="noopener">Қабылдау талаптары →</a>
+      </div>
+      <div class="pgrid">
+        <div data-i="i22"><b>Екі бағдарлама</b><span><strong>Pioneer Research Institute:</strong> профессормен 1:1 жеке зерттеу, Oberlin College арқылы 4 колледж кредиті.<br><strong>Global Problem-Solving Institute:</strong> 12 апталық командалық жоба, жаһандық мәселелер, 4 профессор, UNC Chapel Hill кредиті.</span></div>
+        <div data-i="i23"><b>Мерзімдер</b><span>Research Institute: көктем–жаз (ақпан–шілде) немесе жазғы кезең (маусым–тамыз/қыркүйек). 2027 жазғы кезеңінің соңғы мерзімі қаңтардың 2-аптасында жарияланады. Ерте тапсырған тиімді.</span></div>
+        <div data-i="i24"><b>Құны</b><span>Research Institute: 7 465 АҚШ доллары. Отбасының қаржылық жағдайы расталса, мұқтаждыққа негізделген стипендия бар (саны шектеулі).</span></div>
+        <div data-i="i25"><b>Өтінімге не керек</b><span>Жеке және оқу деректері, 4-ке дейін қызығушылық саласы, қысқа эсселер, ұзын эссе, бағалар табелі (транскрипт). SAT/TOEFL міндетті емес. Кейін: кеңесшінің не мұғалімнің бағасы, видео-сұхбат, уақытқа жазба жұмыс.</span></div>
+        <div data-i="i26"><b>Кеңесшінің рөлі</b><span>Ұзын эссені тапсырудан кемінде бір апта бұрын кеңесшіні жүйеге шақыру керек. Тапсырмас бұрын маған келіңдер, бірге дайындаламыз.</span></div>
+      </div>
+      <p data-i="i27" class="note" style="grid-column:1/-1">Дереккөз: pioneeracademics.com, 2026 жылғы 17 желтоқсанда тексерілді. Бағасы мен мерзімдері өзгеруі мүмкін.</p>
+    </article>
+    <div class="chips" id="opChips" style="margin:28px 0 16px"></div>
+    <div class="op" id="opList"></div>
+    <p data-i="i28" class="note" hidden>Pioneer Academics-тен басқа бағдарламалар мен мерзімдер әзірге үлгі ретінде берілген.</p>
+  </div>
+</section>
+
+<section class="band about" id="contact">
+  <div class="in">
+    <div>
+      <h2 data-i="i35">Кеңес алу</h2>
+      <p data-i="i36">Жаңалықтарды Instagram-нан бақыла: <a href="https://www.instagram.com/tarazbil_counseling/" target="_blank" rel="noopener"><b>@tarazbil_counseling</b></a>.</p>
+      <p data-i="i37">Мамандық таңдау, ЖОО мен пәндер комбинациясы, портфолио немесе сенімсіздік туралы сұрағың болса, кәсіби бағдар берушіге кел.</p>
+      <a class="btn" href="https://t.me/akbar_inayatullayev" target="_blank" rel="noopener" style="margin:6px 0 18px"><span data-i="sgb">Жеке кеңеске жазылу</span>: Telegram @akbar_inayatullayev</a>
+      <div class="steps" id="steps"></div>
+      <h3 data-i="dh" style="margin-top:24px">Не істейміз</h3>
+      <ul data-i="dl" class="dolist"><li>Жеке кеңес: мамандық, ЖОО, пәндер</li><li>Сыныптармен топтық семинарлар</li><li>Маман иелерімен және түлектермен кездесулер</li><li>Кәсіби тесттер: MBTI, Gardner, Tanu AI</li><li>Портфолио мен эссе жазуға көмек</li><li>Қазақстандық және шетелдік университеттер өкілдерімен кездесулер</li><li>Ата-аналарға арналған семинарлар</li></ul>
+    <div class="box">
+      <h3 data-i="i38">Кәсіби бағдар беруші</h3>
+      <dl>
+        <dt data-i="i39">Аты-жөні</dt><dd>Акбар Инаятуллаев</dd>
+        <dt data-i="i40">Почта</dt><dd><a href="mailto:college.counselor@tarazbil.edu.kz" style="overflow-wrap:anywhere">college.counselor@tarazbil.edu.kz</a></dd>
+        <dt data-i="i41">Кабинет</dt><dd><span class="blank">толтырылады</span></dd>
+        <dt data-i="i42">Қабылдау уақыты</dt><dd><span class="blank">толтырылады</span></dd>
+        <dt data-i="i43">Телефон</dt><dd><span class="blank">толтырылады</span></dd>
+        <dt data-i="tg">Telegram</dt><dd><span data-i="tgv">«Taraz BIL Counseling» арнасы (ата-аналар мен оқушыларға)</span></dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/tarazbil_counseling/" target="_blank" rel="noopener">@tarazbil_counseling</a></dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+  <div class="in">
+    <span data-i="i44">tarazbil_counseling · Дарынды ер балаларға арналған мамандандырылған «Білім-Инновация» лицей-интернаты, Тараз қаласы</span>
+    <a href="https://www.instagram.com/tarazbil_counseling/" target="_blank" rel="noopener">Instagram: @tarazbil_counseling</a>
+    <a data-i="i45" href="#top">Жоғарыға ↑</a>
+  </div>
+</footer>
+
+<script>
+{
+const I18N={"i0": {"ru": "Объявления", "en": "Announcements"}, "i1": {"ru": "Мероприятия", "en": "Events"}, "i2": {"ru": "Возможности", "en": "Opportunities"}, "i3": {"ru": "Профессии", "en": "Careers"}, "i4": {"ru": "Консультация", "en": "Counseling"}, "i5": {"ru": "Выберем твою будущую профессию вместе", "en": "Let’s choose your future career together"}, "i6": {"ru": "Кабинет профориентации лицея-интерната «Білім-Инновация» в Таразе: объявления, мероприятия, гранты и олимпиады в одном месте.", "en": "The career guidance office of Bilim-Innovation Lyceum in Taraz: announcements, events, grants and olympiads in one place."}, "i7": {"ru": "Смотреть возможности", "en": "See opportunities"}, "i8": {"ru": "Записаться на консультацию", "en": "Book a consultation"}, "i9": {"ru": "Медицина", "en": "Medicine"}, "i10": {"ru": "Инженерия", "en": "Engineering"}, "i11": {"ru": "Педагогика", "en": "Education"}, "i12": {"ru": "Объявления", "en": "Announcements"}, "i13": {"ru": "Важные новости и напоминания", "en": "Important news and reminders"}, "i14": {"ru": "Мероприятия", "en": "Events"}, "i15": {"ru": "Встречи, экскурсии и тренинги", "en": "Meetings, tours and trainings"}, "i16": {"ru": "Возможности", "en": "Opportunities"}, "i17": {"ru": "Гранты, олимпиады, летние школы, волонтёрство", "en": "Grants, olympiads, summer schools, volunteering"}, "i18": {"ru": "Онлайн-исследование · 9–12 классы", "en": "Online research · grades 9–12"}, "i19": {"ru": "Pioneer Academics — международная онлайн-программа научных исследований для школьников. Ученик работает один на один с профессором университета из США или другой страны и пишет собственную научную статью университетского уровня. Программа полностью онлайн, поэтому участвовать можно и из Тараза.", "en": "Pioneer Academics is an international online research programme for high school students. Each student works one-on-one with a university professor from the US or elsewhere and writes an original, undergraduate-level research paper. It runs fully online, so you can take part from Taraz."}, "i20": {"ru": "Для тех, кто хочет поступить в лучшие зарубежные университеты, это одно из самых сильных достижений в портфолио: настоящий исследовательский опыт, оценка профессора и кредиты колледжа.", "en": "For students aiming at top universities abroad, it is one of the strongest portfolio achievements: real research experience, a professor’s evaluation and college credit."}, "i21": {"ru": "Требования к поступлению →", "en": "Admission requirements →"}, "i22": {"ru": "<b>Две программы</b><span><strong>Pioneer Research Institute:</strong> индивидуальное исследование с профессором, 4 кредита колледжа через Oberlin College.<br><strong>Global Problem-Solving Institute:</strong> 12-недельный командный проект по глобальным проблемам, 4 профессора, кредиты UNC Chapel Hill.</span>", "en": "<b>Two programmes</b><span><strong>Pioneer Research Institute:</strong> one-on-one research with a professor, 4 college credits through Oberlin College.<br><strong>Global Problem-Solving Institute:</strong> a 12-week team project on global issues, 4 professors, credit from UNC Chapel Hill.</span>"}, "i23": {"ru": "<b>Сроки</b><span>Research Institute: весна–лето (февраль–июль) или летний период (июнь–август/сентябрь). Финальный дедлайн летнего периода 2027 года объявят во вторую неделю января. Подавать раньше выгоднее.</span>", "en": "<b>Dates</b><span>Research Institute: spring-to-summer (February–July) or summer term (June–August/September). The 2027 summer term final deadline will be announced in the second week of January. Applying early helps.</span>"}, "i24": {"ru": "<b>Стоимость</b><span>Research Institute: 7 465 долларов США. Если финансовое положение семьи подтверждено, есть стипендии по потребности (количество ограничено).</span>", "en": "<b>Cost</b><span>Research Institute: US$7,465. Need-based scholarships are available where family need can be verified (limited).</span>"}, "i25": {"ru": "<b>Что нужно для заявки</b><span>Личные и учебные данные, до 4 областей интересов, короткие эссе, длинное эссе, табель оценок (транскрипт). SAT/TOEFL не обязательны. Затем: оценка от консультанта или учителя, видеоинтервью, письменное задание на время.</span>", "en": "<b>What you need to apply</b><span>Personal and academic details, up to 4 interest areas, short essays, a long essay and your transcript. SAT/TOEFL are optional. Later: a counselor or teacher assessment, a video interview and a timed writing task.</span>"}, "i26": {"ru": "<b>Роль консультанта</b><span>Пригласить консультанта в систему нужно минимум за неделю до подачи длинного эссе. Приходите ко мне до подачи, подготовимся вместе.</span>", "en": "<b>Counselor’s role</b><span>You must invite your counselor at least a week before submitting the long essay. Come and see me before you apply, and we’ll prepare together.</span>"}, "i27": {"ru": "Источник: pioneeracademics.com, проверено 17 декабря 2026 года. Стоимость и сроки могут измениться.", "en": "Source: pioneeracademics.com, checked December 17, 2026. Fees and dates may change."}, "i28": {"ru": "Программы и сроки, кроме Pioneer Academics, пока приведены как примеры.", "en": "Apart from Pioneer Academics, programmes and dates are examples for now."}, "i29": {"ru": "Изучение профессий", "en": "Explore careers"}, "i30": {"ru": "Узнай себя, изучи профессии, выбери предметы ЕНТ и вуз", "en": "Know yourself, explore careers, pick your UNT subjects and university"}, "i31": {"ru": "Подробнее на eduser.app →", "en": "Explore more on eduser.app →"}, "i32": {"ru": "Что тебе нравится?", "en": "What do you enjoy?"}, "i33": {"ru": "Выбери несколько. Профессии ниже выстроятся по тому, насколько они тебе подходят.", "en": "Pick a few. The careers below will sort by how well they match you."}, "i34": {"ru": "Профильные предметы ЕНТ даны как общий ориентир. Перед подачей документов проверьте официальный список (testcenter.kz) или eduser.app. Вузы, проходные баллы, профтест и курсы подготовки к ЕНТ есть на eduser.app.", "en": "UNT profile subjects are a general guide. Check the official list (testcenter.kz) or eduser.app before applying. Universities, pass scores, a career test and UNT prep courses are on eduser.app."}, "i35": {"ru": "Консультация", "en": "Counseling"}, "i36": {"ru": "Следите за новостями в Instagram: <a href=\"https://www.instagram.com/tarazbil_counseling/\" target=\"_blank\" rel=\"noopener\"><b>@tarazbil_counseling</b></a>.", "en": "Follow our news on Instagram: <a href=\"https://www.instagram.com/tarazbil_counseling/\" target=\"_blank\" rel=\"noopener\"><b>@tarazbil_counseling</b></a>."}, "i37": {"ru": "Если у тебя есть вопросы о выборе профессии, вуза и предметов, портфолио или ты просто не уверен, приходи к профориентатору.", "en": "If you have questions about choosing a career, university or subjects, your portfolio, or you just feel unsure, come and see the career counselor."}, "i38": {"ru": "Профориентатор", "en": "Career counselor"}, "i39": {"ru": "Имя", "en": "Name"}, "i40": {"ru": "Почта", "en": "Email"}, "i41": {"ru": "Кабинет", "en": "Office"}, "i42": {"ru": "Часы приёма", "en": "Office hours"}, "i43": {"ru": "Телефон", "en": "Phone"}, "i44": {"ru": "tarazbil_counseling · Лицей-интернат «Білім-Инновация», г. Тараз · кабинет профориентации", "en": "tarazbil_counseling · Bilim-Innovation Lyceum, Taraz · career guidance office"}, "i45": {"ru": "Наверх ↑", "en": "Back to top ↑"}};
+Object.assign(I18N,{"n6": {"ru": "Тесты", "en": "Tests"}, "n7": {"ru": "Экзамены", "en": "Exams"}, "mbtit": {"ru": "MBTI: 16 типов личности", "en": "MBTI: 16 personality types"}, "mbtix": {"ru": "Определяет характер по 4 шкалам: откуда ты берёшь энергию (экстраверт или интроверт), как воспринимаешь информацию, как принимаешь решения и как организуешь жизнь. В результате — один из 16 типов, например INTJ или ENFP, и подходящая рабочая среда.", "en": "Describes your personality on 4 scales: where you get energy (extravert or introvert), how you take in information, how you make decisions and how you organise your life. You get one of 16 types, such as INTJ or ENFP, and the work settings that suit you."}, "mbtim": {"ru": "Бесплатно, около 10–12 минут, на русском", "en": "Free, about 10–12 minutes, in Russian"}, "mbtib": {"ru": "Пройти тест", "en": "Take the test"}, "gardt": {"ru": "Гарднер: 9 типов интеллекта", "en": "Gardner: 9 types of intelligence"}, "gardx": {"ru": "По теории Говарда Гарднера у каждого человека несколько видов интеллекта: лингвистический, логико-математический, пространственный, музыкальный, телесно-кинестетический, межличностный, внутриличностный, натуралистический и экзистенциальный. Тест показывает, какие из них у тебя сильнее.", "en": "Howard Gardner’s theory says everyone has several kinds of intelligence: linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, naturalist and existential. The test shows which are strongest in you."}, "gardm": {"ru": "Бесплатно, онлайн, на русском", "en": "Free, online, in Russian"}, "gardb": {"ru": "Пройти тест", "en": "Take the test"}, "th": {"ru": "Перед консультацией пройди два теста", "en": "Take two tests before your consultation"}, "tp": {"ru": "Прежде чем записаться на консультацию по выбору профессии, пройди эти два теста и принеси скриншоты результатов. По ним мы вместе разберём подходящие профессии и вузы.", "en": "Before you book a career consultation, take these two tests and bring screenshots of your results. We will use them to look at careers and universities that fit you."}, "ts1": {"ru": "Пройди тест MBTI", "en": "Take the MBTI test"}, "ts2": {"ru": "Пройди тест Гарднера", "en": "Take the Gardner test"}, "ts3": {"ru": "Сохрани скриншоты обоих результатов", "en": "Save screenshots of both results"}, "ts4": {"ru": "Запишись на консультацию и принеси результаты", "en": "Book a consultation and bring your results"}, "ieltsx": {"ru": "Международный экзамен, подтверждающий знание английского. Четыре части: аудирование, чтение, письмо и говорение, баллы от 0 до 9. Его требуют зарубежные и многие казахстанские вузы. Результат действует 2 года.", "en": "An international English proficiency exam with listening, reading, writing and speaking, scored from 0 to 9. Required by universities abroad and many in Kazakhstan. Results are valid for 2 years."}, "ieltsw": {"ru": "Для кого: кто хочет учиться за рубежом или на английском", "en": "For: students planning to study abroad or in English"}, "satx": {"ru": "Стандартизированный экзамен для поступления в университеты США. Два раздела: математика и чтение с письмом. Сдаётся на компьютере, баллы от 400 до 1600.", "en": "A standardised test for US university admission with two sections, Math and Reading & Writing. Taken on a computer, scored from 400 to 1600."}, "satw": {"ru": "Для кого: поступающим в вузы США и других стран", "en": "For: applicants to US and other universities abroad"}, "apx": {"ru": "Предметные экзамены College Board: математика, физика, химия, биология, экономика, информатика и другие. Баллы от 1 до 5. Высокий балл даёт преимущество при поступлении за рубеж, некоторые университеты засчитывают его как кредит. Обычно проходят в мае.", "en": "College Board subject exams in maths, physics, chemistry, biology, economics, computer science and more, scored 1 to 5. High scores strengthen applications abroad, and some universities give credit for them. Usually held in May."}, "apw": {"ru": "Для кого: кто хочет подтвердить сильные предметы", "en": "For: students who want to prove strength in a subject"}, "psatx": {"ru": "Подготовительная версия SAT. По структуре похож на SAT, помогает заранее узнать свой уровень и спланировать подготовку.", "en": "A practice version of the SAT with a similar structure. It shows your level early and helps you plan SAT preparation."}, "psatw": {"ru": "Следующая сдача: март 2027 года. Октябрьский PSAT уже прошёл.", "en": "Next sitting: March 2027. The October PSAT has already taken place."}, "eh": {"ru": "Международные экзамены", "en": "International exams"}, "ep": {"ru": "IELTS, SAT, AP и PSAT можно сдать в нашем лицее", "en": "You can take IELTS, SAT, AP and PSAT at our lyceum"}, "eb": {"ru": "Можно сдать в нашем лицее", "en": "Available at our lyceum"}, "en": {"ru": "О датах, регистрации и оплате спрашивайте у профориентатора.", "en": "Ask the career counselor about dates, registration and fees."}});
+Object.assign(I18N,{"rh": {"ru": "Наши результаты", "en": "Our results"}, "rp": {"ru": "Достижения учеников лицея на международных экзаменах и при поступлении за рубеж", "en": "What our students achieve in international exams and admissions abroad"}, "rch": {"ru": "IELTS и SAT: сравнение двух учебных лет", "en": "IELTS and SAT: two school years compared"}, "rcn": {"ru": "2026–2027 учебный год: итоги первой четверти.", "en": "2026–2027: results after the first term."}, "roh": {"ru": "Приглашения от зарубежных университетов", "en": "Offers from universities abroad"}, "rop": {"ru": "Приглашения и гранты, полученные выпускниками в 2025–2026 учебном году", "en": "Offers and grants our graduates received in 2025–2026"}, "c1": {"ru": "Университет", "en": "University"}, "c2": {"ru": "Страна", "en": "Country"}, "c3": {"ru": "Финансирование", "en": "Funding"}, "rgh": {"ru": "Международные программы", "en": "International programmes"}, "ruh": {"ru": "Университеты, с которыми мы встречались", "en": "Universities we have hosted"}, "n8": {"ru": "Результаты", "en": "Results"}, "ph": {"ru": "Прошедшие мероприятия", "en": "Past events"}, "ceeb": {"ru": "CEEB-код лицея: <b>777126</b>. Указывайте его при регистрации, чтобы результаты SAT и AP приходили в школу.", "en": "Lyceum CEEB code: <b>777126</b>. Enter it when you register so your SAT and AP scores are sent to the school."}, "tg": {"ru": "Telegram", "en": "Telegram"}, "tgv": {"ru": "Канал «Taraz BIL Counseling» (для родителей и учеников)", "en": "“Taraz BIL Counseling” channel (for parents and students)"}, "dh": {"ru": "Чем мы занимаемся", "en": "What we do"}, "dl": {"ru": "<li>Индивидуальные консультации: профессия, вуз, предметы</li><li>Групповые семинары с классами</li><li>Встречи с профессионалами и выпускниками</li><li>Профтесты: MBTI, Gardner, Tanu AI</li><li>Помощь с портфолио и эссе</li><li>Встречи с представителями казахстанских и зарубежных вузов</li><li>Семинары для родителей</li>", "en": "<li>One-to-one advice on careers, universities and subjects</li><li>Group seminars with classes</li><li>Meetings with professionals and alumni</li><li>Career tests: MBTI, Gardner, Tanu AI</li><li>Help with portfolios and essays</li><li>Visits from Kazakh and international universities</li><li>Seminars for parents</li>"}, "i44": {"ru": "tarazbil_counseling · Специализированный лицей-интернат «Білім-Инновация» для одарённых мальчиков, г. Тараз", "en": "tarazbil_counseling · Bilim-Innovation Specialized Boarding Lyceum for Gifted Boys, Taraz"}});
+Object.assign(I18N,{"i6": {"ru": "Для лицея важно, чтобы каждый ученик был готов к поступлению в качественный университет. tarazbil_counseling помогает на этом пути: выбор профессии, экзамены, возможности и мероприятия в одном месте.", "en": "Our lyceum wants every student to be ready for a quality university. tarazbil_counseling helps along the way: career choice, exams, opportunities and events in one place."}});
+Object.assign(I18N,{"i5": {"ru": "Готовимся к качественному университету вместе", "en": "Let’s prepare for a quality university together"}, "i6": {"ru": "Для лицея важно, чтобы каждый ученик был готов к поступлению в качественный университет. tarazbil_counseling помогает на этом пути: экзамены, возможности, мероприятия и подготовка к поступлению в одном месте.", "en": "Our lyceum wants every student to be ready for a quality university. tarazbil_counseling helps along the way: exams, opportunities, events and admissions preparation in one place."}});
+Object.assign(I18N,{"i5": {"ru": "Качественно готовимся к университетам Казахстана и зарубежья", "en": "Preparing well for universities in Kazakhstan and abroad"}});
+Object.assign(I18N,{"u1": {"ru": "Университеты", "en": "Universities"}});
+Object.assign(I18N,{"sg": {"ru": "Запись на консультацию", "en": "Book a consultation"}, "sgb": {"ru": "Записаться через Telegram", "en": "Book via Telegram"}});
+Object.assign(I18N,{"sgb": {"ru": "Запись на консультацию", "en": "Book a consultation"}});
+Object.assign(I18N,{"qh": {"ru": "Топ-100 университетов QS", "en": "QS Top 100 universities"}, "qp": {"ru": "100 лучших университетов мира по странам. Выбери страну или найди по названию.", "en": "The world’s top 100 universities by country. Pick a country or search by name."}, "qn": {"ru": "Источник: QS World University Rankings 2027 (опубликован в июне 2026 года). Университеты, разделившие место, отмечены знаком «=».", "en": "Source: QS World University Rankings 2027 (published June 2026). Tied places are marked with “=”."}});
+const LANGS=['kk','ru','en'];
+let lang='kk';try{const v=localStorage.getItem('lang');if(LANGS.includes(v))lang=v}catch(e){}
+const L=v=>v&&typeof v==='object'?(v[lang]||v.kk):v;
+const U={
+ kk:{all:'Барлығы',none:'Ештеңе табылмады',past:'Өтіп кетті',today:'Бүгін',tom:'Ертең',left:n=>`${n} күн қалды`,dlPast:'Мерзімі өтті',dl:(d,n)=>`Мерзімі: ${d} (${n} күн)`,open:'Тұрақты',who:'Кімге:',unt:'ҰБТ:',fit:'Саған сай:',imp:'Маңызды',more:'Толығырақ',does:'Не істейді',where:'Қайда жұмыс істейді',pros:'Артықшылығы',cons:'Кемшілігі',count:n=>`${n} мамандық`,up:'алдағы іс-шара',opn:'ашық мүмкіндік',next:'келесі:',noev:'жоспарланған іс-шара жоқ',poster:'афишасы',q:'Іздеу…',pq:'Мамандықты іздеу…',blank:'толтырылады',
+  MON:['қаңтар','ақпан','наурыз','сәуір','мамыр','маусым','шілде','тамыз','қыркүйек','қазан','қараша','желтоқсан'],WD:['жексенбі','дүйсенбі','сейсенбі','сәрсенбі','бейсенбі','жұма','сенбі']},
+ ru:{all:'Все',none:'Ничего не найдено',past:'Прошло',today:'Сегодня',tom:'Завтра',left:n=>`Осталось дней: ${n}`,dlPast:'Срок истёк',dl:(d,n)=>`Срок: ${d} (${n} дн.)`,open:'Постоянно',who:'Для кого:',unt:'ЕНТ:',fit:'Подходит тебе:',imp:'Важно',more:'Подробнее',does:'Чем занимается',where:'Где работает',pros:'Плюсы',cons:'Минусы',count:n=>`Профессий: ${n}`,up:'предстоящих мероприятия',opn:'открытых возможностей',next:'следующее:',noev:'мероприятий не запланировано',poster:'афиша',q:'Поиск…',pq:'Поиск профессии…',blank:'будет заполнено',
+  MON:['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'],WD:['воскресенье','понедельник','вторник','среда','четверг','пятница','суббота']},
+ en:{all:'All',none:'Nothing found',past:'Past',today:'Today',tom:'Tomorrow',left:n=>`${n} days left`,dlPast:'Deadline passed',dl:(d,n)=>`Deadline: ${d} (${n} days)`,open:'Ongoing',who:'For:',unt:'UNT:',fit:'Matches you:',imp:'Important',more:'More',does:'What they do',where:'Where they work',pros:'Pros',cons:'Cons',count:n=>`${n} careers`,up:'upcoming events',opn:'open opportunities',next:'next:',noev:'no events planned',poster:'poster',q:'Search…',pq:'Search careers…',blank:'to be added',
+  MON:['January','February','March','April','May','June','July','August','September','October','November','December'],WD:['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']}
+};
+const u=()=>U[lang];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const days=s=>Math.round((pd(s)-today)/864e5);
+const fmt=s=>{const d=pd(s);return lang==='en'?`${u().MON[d.getMonth()]} ${d.getDate()}`:d.getDate()+' '+u().MON[d.getMonth()]};
+
+/* ---- ДЕРЕКТЕР ---- */
+const C={
+ fb:{kk:'Кері байланыс',ru:'Обратная связь',en:'Feedback'},
+ meet:{kk:'Кездесу',ru:'Встреча',en:'Meeting'},
+ alum:{kk:'Түлекпен кездесу',ru:'Встреча с выпускником',en:'Alumni meeting'},
+ abroad:{kk:'Шетелде оқу',ru:'Учёба за рубежом',en:'Study abroad'},
+ fair:{kk:'Мансап жәрмеңкесі',ru:'Ярмарка карьеры',en:'Career fair'},
+ grant:{kk:'Грант',ru:'Грант',en:'Grant'},
+ olymp:{kk:'Олимпиада',ru:'Олимпиада',en:'Olympiad'},
+ comp:{kk:'Байқау',ru:'Конкурс',en:'Competition'},
+ summer:{kk:'Жазғы мектеп',ru:'Летняя школа',en:'Summer school'},
+ vol:{kk:'Волонтерлік',ru:'Волонтёрство',en:'Volunteering'},
+ uni:{kk:'Университетпен кездесу',ru:'Встреча с университетом',en:'University visit'},
+ work:{kk:'Шеберлік сабағы',ru:'Мастер-класс',en:'Workshop'},
+ exam:{kk:'Емтихан',ru:'Экзамен',en:'Exam'},
+ prog:{kk:'Бағдарлама',ru:'Программа',en:'Programme'},
+ res:{kk:'Зерттеу',ru:'Исследования',en:'Research'},
+ plat:{kk:'Платформа',ru:'Платформа',en:'Platform'}
+};
+const HALL={kk:'Акт залы',ru:'Актовый зал',en:'Assembly hall'};
+const LYC={kk:'Лицей',ru:'Лицей',en:'Lyceum'};
+const FORM='https://forms.gle/etsJz74QtcAr1aCJA';
+const ANN=[
+ {d:'2026-12-17',c:'fb',pin:1,ln:FORM,
+  t:{kk:'Job Fair 2026 бойынша кері байланыс',ru:'Обратная связь по Job Fair 2026',en:'Job Fair 2026 feedback'},
+  x:{kk:'Job Fair іс-шарасына қатысқан оқушылар, пікірлеріңді қалдырыңдар. Бұл келесі іс-шараларды жақсартуға көмектеседі.',ru:'Ученики, которые были на Job Fair, оставьте свой отзыв. Это поможет сделать следующие мероприятия лучше.',en:'Students who attended the Job Fair, please share your feedback. It helps us make the next events better.'},
+  lt:{kk:'Кері байланыс формасы',ru:'Форма обратной связи',en:'Feedback form'}}
+];
+const EV=[
+ {d:'2026-09-09',c:'prog',tm:'',w:LYC,t:{"kk": "Tomorrow AI School", "ru": "Tomorrow AI School", "en": "Tomorrow AI School"},x:{"kk": "IT және жасанды интеллект бағыты бойынша таныстырылым.", "ru": "Презентация программы по IT и искусственному интеллекту.", "en": "An introduction to IT and artificial intelligence studies."}},
+ {d:'2026-09-19',c:'fair',tm:'',w:LYC,who:{"kk": "8–10-сынып", "ru": "8–10 классы", "en": "Grades 8–10"},t:{"kk": "Pioneer Summit", "ru": "Pioneer Summit", "en": "Pioneer Summit"},x:{"kk": "Шетелдік университеттер жәрмеңкесі.", "ru": "Ярмарка зарубежных университетов.", "en": "A fair of universities from abroad."}},
+ {d:'2026-09-21',c:'uni',tm:'',w:LYC,who:{"kk": "10–11-сынып", "ru": "10–11 классы", "en": "Grades 10–11"},t:{"kk": "CUHK Shenzhen", "ru": "CUHK Shenzhen", "en": "CUHK Shenzhen"},x:{"kk": "Қытайдағы университетпен кездесу.", "ru": "Встреча с университетом из Китая.", "en": "A visit from a university in China."}},
+ {d:'2026-10-07',c:'uni',tm:'',w:LYC,who:{"kk": "9–11-сынып", "ru": "9–11 классы", "en": "Grades 9–11"},t:{"kk": "NYU Abu Dhabi", "ru": "NYU Abu Dhabi", "en": "NYU Abu Dhabi"},x:{"kk": "БАӘ-дегі Нью-Йорк университетінің кампусымен кездесу.", "ru": "Встреча с кампусом Нью-Йоркского университета в ОАЭ.", "en": "A visit from New York University’s campus in the UAE."}},
+ {d:'2026-10-09',c:'exam',tm:'',w:LYC,who:{"kk": "8–10-сынып", "ru": "8–10 классы", "en": "Grades 8–10"},t:{"kk": "PSAT емтиханы", "ru": "Экзамен PSAT", "en": "PSAT exam"},x:{"kk": "SAT-қа дайындық ретінде лицейде өтті.", "ru": "Прошёл в лицее как подготовка к SAT.", "en": "Held at the lyceum as SAT preparation."}},
+ {d:'2026-10-11',c:'work',tm:'',w:LYC,who:{"kk": "8–10-сынып", "ru": "8–10 классы", "en": "Grades 8–10"},t:{"kk": "How to Build a Portfolio for TOP Universities Abroad", "ru": "How to Build a Portfolio for TOP Universities Abroad", "en": "How to Build a Portfolio for TOP Universities Abroad"},x:{"kk": "Ернар Ақшабаевтың дәрісі: АҚШ пен Ұлыбритания университеттеріне портфолио құрастыру.", "ru": "Лекция Ернара Акшабаева: как собрать портфолио для университетов США и Великобритании.", "en": "A talk by Ernar Akshabaev on building a portfolio for US and UK universities."}},
+ {d:'2026-10-12',c:'uni',tm:'',w:LYC,who:{"kk": "10–11-сынып", "ru": "10–11 классы", "en": "Grades 10–11"},t:{"kk": "HKUST", "ru": "HKUST", "en": "HKUST"},x:{"kk": "Гонконг ғылым және технология университетімен кездесу.", "ru": "Встреча с Гонконгским университетом науки и технологий.", "en": "A visit from the Hong Kong University of Science and Technology."}},
+ {d:'2026-10-20',c:'work',tm:'',w:LYC,who:{"kk": "11-сынып", "ru": "11 класс", "en": "Grade 11"},t:{"kk": "Essay Writing Galaxy", "ru": "Essay Writing Galaxy", "en": "Essay Writing Galaxy"},x:{"kk": "Университетке эссені қалай жазу керек.", "ru": "Как писать эссе для поступления в университет.", "en": "How to write a university application essay."}},
+ {d:'2026-10-23',c:'work',tm:'',w:LYC,who:{"kk": "9–11-сынып", "ru": "9–11 классы", "en": "Grades 9–11"},t:{"kk": "IELTS: Inky Academy", "ru": "IELTS: Inky Academy", "en": "IELTS: Inky Academy"},x:{"kk": "IELTS емтиханына дайындық бойынша кездесу.", "ru": "Встреча о подготовке к IELTS.", "en": "A session on IELTS preparation."}},
+ {d:'2026-12-22',c:'alum',tm:'15:30',img:'poster-nurganat.jpg',
+  w:{kk:'«Білім-Инновация» лицей-интернаты, акт залы',ru:'Лицей-интернат «Білім-Инновация», актовый зал',en:'Bilim-Innovation Lyceum, assembly hall'},
+  t:{kk:'Түлекпен кездесу: Нұрғанат Бақытжанұлы',ru:'Встреча с выпускником: Нурганат Бакытжанулы',en:'Alumni meeting: Nurganat Bakytzhanuly'},
+  x:{kk:'Лицейдің 2026 жылғы түлегі, Maqsut Narikbayev University (MNU), International Relations. ҰБТ 140 (екі рет), IELTS 8.0 (екі рет), «Алтын белгі» иегері, республикалық олимпиадада 3 алтын, 1 күміс, «XXI ғасыр көшбасшысы» сайысының абсолютті жеңімпазы. Тақырыптар: ҰБТ кеңестері, IELTS тәжірибесі, олимпиада дайындығы, шығармашылық жарыстар.',
+     ru:'Выпускник лицея 2026 года, Maqsut Narikbayev University (MNU), International Relations. ЕНТ 140 (дважды), IELTS 8.0 (дважды), обладатель «Алтын белгі», 3 золота и 1 серебро на республиканской олимпиаде, абсолютный победитель конкурса «Лидер XXI века». Темы: советы по ЕНТ, опыт IELTS, подготовка к олимпиадам, творческие конкурсы.',
+     en:'Class of 2026 graduate, now at Maqsut Narikbayev University (MNU), International Relations. UNT 140 (twice), IELTS 8.0 (twice), Altyn Belgi holder, 3 gold and 1 silver at the national olympiad, overall winner of the national “21st Century Leader” contest. Topics: UNT tips, IELTS experience, olympiad preparation, creative competitions.'}},
+ {d:'2026-12-23',c:'alum',tm:'15:30',img:'poster-margulan.jpg',w:HALL,
+  t:{kk:'Марғұлан Шарелмен кездесу',ru:'Встреча с Маргуланом Шарелем',en:'Meeting with Margulan Sharel'},
+  x:{kk:'«Олимпиададан әлемнің үздік университеттеріне». IMO олимпиадасының үш дүркін жеңімпазы, 2026 жылғы абсолютті үздік математик, University of Cambridge және Imperial College London. Олимпиадаға қызығатын және ТОП университеттерге түскісі келетін барлық оқушылар қатыса алады.',
+     ru:'«От олимпиад к лучшим университетам мира». Трёхкратный призёр IMO, абсолютный лучший математик 2026 года, University of Cambridge и Imperial College London. Приглашаются все, кто интересуется олимпиадами и хочет поступить в топовые университеты.',
+     en:'“From olympiads to the world’s top universities.” Three-time IMO winner, overall top mathematician of 2026, University of Cambridge and Imperial College London. Open to every student interested in olympiads and top universities.'}},
+ {d:'2026-12-24',c:'abroad',tm:'16:30',w:HALL,
+  t:{kk:'How to apply USA/Abroad: Ерсайын Тоқбергенмен кездесу',ru:'How to apply USA/Abroad: встреча с Ерсаином Токбергеном',en:'How to apply USA/Abroad with Yersayin Tokbergen'},
+  x:{kk:'АҚШ пен шетел университеттеріне қалай тапсыру керегі туралы кездесу. Шетелде оқығысы келетін оқушыларға арналған.',ru:'Встреча о том, как поступать в университеты США и других стран. Для тех, кто хочет учиться за рубежом.',en:'How to apply to universities in the USA and abroad. For students who want to study overseas.'}},
+ {d:'2026-12-17',c:'fair',tm:'',w:LYC,ln:'https://jobfair2026tarazbil.netlify.app',
+  t:{kk:'Job Fair 2026',ru:'Job Fair 2026',en:'Job Fair 2026'},
+  x:{kk:'Мансап жәрмеңкесі. Кері байланыс формасы «Хабарландырулар» бөлімінде.',ru:'Ярмарка карьеры. Форма обратной связи — в разделе «Объявления».',en:'Career fair. The feedback form is in Announcements.'},
+  lt:{kk:'Іс-шара сайты',ru:'Сайт мероприятия',en:'Event website'}},
+ {d:'2026-12-08',c:'alum',tm:'15:30',w:LYC,img:'poster-daniyal.jpg',
+  t:{kk:'Робототехниканың берер мүмкіндіктері: Мейрамбек Даниял',ru:'Возможности робототехники: Мейрамбек Даниял',en:'What robotics opens up: Meirambek Daniyal'},
+  x:{kk:'БИЛ түлегі, Nazarbayev University студенті. Робототехника арқылы білім, жоба, жүлде және даму мүмкіндіктері туралы. Қатысушылар: 9–11-сыныптар.',ru:'Выпускник БИЛ, студент Nazarbayev University. О знаниях, проектах, наградах и развитии через робототехнику. Участники: 9–11 классы.',en:'BIL graduate, Nazarbayev University student. On learning, projects, awards and growth through robotics. For grades 9–11.'}}
+];
+const OP=[
+ {c:'res',dl:'',who:{"kk": "10–11-сынып", "ru": "10–11 классы", "en": "Grades 10–11"},t:{"kk": "RSI: Research Science Institute (MIT)", "ru": "RSI: Research Science Institute (MIT)", "en": "RSI: Research Science Institute (MIT)"},x:{"kk": "MIT-те өтетін жазғы ғылыми-зерттеу бағдарламасы. Оқушылар ғалымдармен бірге өз жобасын жасайды. Іріктеу өте қатаң.", "ru": "Летняя научная программа в MIT. Ученики работают над собственным проектом вместе с учёными. Очень строгий отбор.", "en": "A summer research programme at MIT where students do their own project with scientists. Highly selective."}},
+ {c:'prog',dl:'',who:{"kk": "АҚШ-қа тапсыратындар", "ru": "Поступающие в США", "en": "Applicants to the US"},t:{"kk": "EducationUSA: Competitive College Club (CCC)", "ru": "EducationUSA: Competitive College Club (CCC)", "en": "EducationUSA: Competitive College Club (CCC)"},x:{"kk": "АҚШ университеттеріне тапсыратын оқушыларға арналған тегін дайындық бағдарламасы: эссе, құжаттар, тесттер.", "ru": "Бесплатная программа подготовки для поступающих в университеты США: эссе, документы, тесты.", "en": "A free programme for students applying to US universities: essays, documents and tests."}},
+ {c:'summer',dl:'',who:{"kk": "9–11-сынып", "ru": "9–11 классы", "en": "Grades 9–11"},t:{"kk": "HKU жазғы лагері", "ru": "Летний лагерь HKU", "en": "HKU summer camp"},x:{"kk": "Гонконг университетінің жазғы бағдарламасы.", "ru": "Летняя программа Гонконгского университета.", "en": "The University of Hong Kong summer programme."}},
+ {c:'plat',dl:'',who:{"kk": "9–11-сынып", "ru": "9–11 классы", "en": "Grades 9–11"},t:{"kk": "Tanu AI профтесті", "ru": "Профтест Tanu AI", "en": "Tanu AI career test"},x:{"kk": "Жасанды интеллектке негізделген кәсіби бағдар платформасы. Нәтижесін кеңесте талдаймыз.", "ru": "Платформа профориентации на основе ИИ. Результаты разбираем на консультации.", "en": "An AI-based career guidance platform. We review results in consultations."}},
+ {c:'grant',dl:'',who:{"kk": "11-сынып", "ru": "11 класс", "en": "Grade 11"},t:{"kk": "Мемлекеттік білім гранты", "ru": "Государственный образовательный грант", "en": "State education grant"},x:{"kk": "ҰБТ нәтижесі бойынша Қазақстан ЖОО-ларында тегін оқу. Мамандық топтарын бірге таңдайық.", "ru": "Бесплатное обучение в вузах Казахстана по результатам ЕНТ. Выберем группы специальностей вместе.", "en": "Free study at Kazakh universities based on UNT results. Let’s choose your programme groups together."}},
+ {c:'olymp',dl:'',who:{"kk": "7–11-сынып", "ru": "7–11 классы", "en": "Grades 7–11"},t:{"kk": "Пән олимпиадалары", "ru": "Предметные олимпиады", "en": "Subject olympiads"},x:{"kk": "Республикалық және халықаралық олимпиада жүлдегерлері ЖОО-ға түсуде артықшылық алады. Тіркелу пән мұғалімі арқылы.", "ru": "Призёры республиканских и международных олимпиад получают преимущество при поступлении. Регистрация через учителя предмета.", "en": "National and international olympiad medallists get an edge in admissions. Register through your subject teacher."}}
+];
+const INT={L:{kk:'Сандар мен логика',ru:'Числа и логика',en:'Numbers and logic'},T:{kk:'Техника, құрастыру',ru:'Техника, конструирование',en:'Tech and building'},H:{kk:'Адамдарға көмектесу',ru:'Помогать людям',en:'Helping people'},N:{kk:'Табиғат, химия, биология',ru:'Природа, химия, биология',en:'Nature, chemistry, biology'},W:{kk:'Тілдер, сөйлеу, жазу',ru:'Языки, речь, письмо',en:'Languages, speaking, writing'},A:{kk:'Сурет, дизайн',ru:'Рисунок, дизайн',en:'Art and design'},B:{kk:'Бизнес, көшбасшылық',ru:'Бизнес, лидерство',en:'Business, leadership'},J:{kk:'Қоғам, заң, саясат',ru:'Общество, право, политика',en:'Society, law, politics'}};
+const S={MI:{kk:'Математика + Информатика',ru:'Математика + Информатика',en:'Mathematics + Computer Science'},MF:{kk:'Математика + Физика',ru:'Математика + Физика',en:'Mathematics + Physics'},MC:{kk:'Математика + шығармашылық емтихан',ru:'Математика + творческий экзамен',en:'Mathematics + creative exam'},CB:{kk:'Химия + Биология',ru:'Химия + Биология',en:'Chemistry + Biology'},BG:{kk:'Биология + География',ru:'Биология + География',en:'Biology + Geography'},MG:{kk:'Математика + География',ru:'Математика + География',en:'Mathematics + Geography'},HL:{kk:'Дүниежүзі тарихы + Құқық негіздері',ru:'Всемирная история + Основы права',en:'World History + Fundamentals of Law'},FH:{kk:'Шет тілі + Дүниежүзі тарихы',ru:'Иностранный язык + Всемирная история',en:'Foreign Language + World History'},SUB:{kk:'Пәнге байланысты',ru:'Зависит от предмета',en:'Depends on the subject'},FG:{kk:'Шет тілі + География',ru:'Иностранный язык + География',en:'Foreign Language + Geography'},CR:{kk:'Шығармашылық емтихан',ru:'Творческий экзамен',en:'Creative exam'}};
+const F={it:{kk:'IT',ru:'IT',en:'IT'},eng:{kk:'Инженерия',ru:'Инженерия',en:'Engineering'},med:{kk:'Медицина',ru:'Медицина',en:'Medicine'},soc:{kk:'Әлеуметтік сала',ru:'Социальная сфера',en:'Social sciences'},nat:{kk:'Жаратылыстану',ru:'Естественные науки',en:'Natural sciences'},bus:{kk:'Бизнес',ru:'Бизнес',en:'Business'},law:{kk:'Құқық',ru:'Право',en:'Law'},intl:{kk:'Халықаралық сала',ru:'Международная сфера',en:'International'},edu:{kk:'Педагогика',ru:'Педагогика',en:'Education'},art:{kk:'Өнер',ru:'Искусство',en:'Arts'}};
+const PROF=[
+{f:'it',s:'MI',i:'LT',
+ kk:['Бағдарламашы','Қосымшалар, сайттар, ойындар мен жүйелерге код жазады, қателерін түзейді.','IT-компаниялар, банктер, стартаптар, фриланс, шетелдік компанияларда қашықтан',['Сұранысы жоғары, жалақысы жақсы','Қашықтан, кез келген елден жұмыс істеуге болады','Нәтижесі бірден көрінеді'],['Ұзақ уақыт компьютер алдында отыру','Технология тез өзгереді, үнемі оқу керек']],
+ ru:['Программист','Пишет код для приложений, сайтов, игр и систем, исправляет ошибки.','IT-компании, банки, стартапы, фриланс, удалённо в зарубежных компаниях',['Высокий спрос и хорошая зарплата','Можно работать удалённо из любой страны','Результат виден сразу'],['Долгие часы за компьютером','Технологии быстро меняются, нужно постоянно учиться']],
+ en:['Software developer','Writes code for apps, websites, games and systems, and fixes bugs.','IT companies, banks, start-ups, freelance, remote work for companies abroad',['High demand and good pay','You can work remotely from anywhere','You see results quickly'],['Long hours at a computer','Technology changes fast, so you keep learning']]},
+{f:'it',s:'MI',i:'LB',
+ kk:['Деректер талдаушысы','Деректерді жинап, тазалап, кесте мен графикке айналдырады, бизнеске шешім ұсынады.','Банктер, телеком, интернет-дүкендер, мемлекеттік органдар, консалтинг',['Барлық салада керек','Математика мен бизнесті ұштастырады','Жасанды интеллект саласына жол ашады'],['Кейде жұмыс біркелкі, деректерді тазалау көп уақыт алады','Статистиканы жақсы білу міндетті']],
+ ru:['Аналитик данных','Собирает и очищает данные, превращает их в таблицы и графики, предлагает решения бизнесу.','Банки, телеком, интернет-магазины, госорганы, консалтинг',['Нужен во всех отраслях','Сочетает математику и бизнес','Открывает путь в сферу ИИ'],['Работа бывает однообразной, очистка данных занимает много времени','Обязательно хорошее знание статистики']],
+ en:['Data analyst','Collects and cleans data, turns it into tables and charts, and recommends decisions.','Banks, telecoms, online retail, government, consulting',['Needed in every industry','Combines maths and business','A path into AI'],['Work can be repetitive, and data cleaning takes time','Strong statistics is a must']]},
+{f:'it',s:'MI',i:'LT',
+ kk:['Жасанды интеллект инженері','Машиналық оқыту модельдерін жасап, үйретіп, өнімге енгізеді.','IT-компаниялар, зерттеу зертханалары, банктер, медицина мен өндірістегі технология бөлімдері',['Ең жылдам дамып жатқан сала','Жалақысы өте жоғары','Әлемдік мәселелерді шешуге қатысасың'],['Математикасы күрделі, магистратура жиі керек','Бәсекелестік жоғары']],
+ ru:['Инженер искусственного интеллекта','Создаёт, обучает и внедряет модели машинного обучения.','IT-компании, исследовательские лаборатории, банки, технологические отделы в медицине и промышленности',['Самая быстрорастущая сфера','Очень высокая зарплата','Участвуешь в решении мировых задач'],['Сложная математика, часто нужна магистратура','Высокая конкуренция']],
+ en:['AI engineer','Builds, trains and deploys machine-learning models.','Tech companies, research labs, banks, tech teams in health and industry',['The fastest-growing field','Very high pay','You work on global problems'],['Hard maths, often needs a master’s degree','Strong competition']]},
+{f:'it',s:'MI',i:'LTJ',
+ kk:['Киберқауіпсіздік маманы','Жүйелердегі осал жерлерді тауып, деректерді хакерлерден қорғайды.','Банктер, мемлекеттік органдар, телеком, IT-компаниялар',['Маман тапшы, сұраныс өсіп келеді','Қызықты, детективке ұқсас жұмыс','Әлемнің кез келген жерінде керек'],['Жауапкершілігі өте жоғары','Түнгі кезекшілік болуы мүмкін']],
+ ru:['Специалист по кибербезопасности','Находит уязвимости в системах и защищает данные от хакеров.','Банки, госорганы, телеком, IT-компании',['Специалистов не хватает, спрос растёт','Интересная, почти детективная работа','Нужен в любой стране мира'],['Очень высокая ответственность','Возможны ночные дежурства']],
+ en:['Cybersecurity specialist','Finds weak spots in systems and protects data from hackers.','Banks, government, telecoms, IT companies',['Shortage of specialists, demand is growing','Interesting, almost detective-like work','Needed everywhere in the world'],['Very high responsibility','May include night shifts']]},
+{f:'it',s:'MI',i:'ATL',
+ kk:['UX/UI дизайнер','Қосымша мен сайттың ыңғайлы әрі әдемі болуын жобалайды, пайдаланушыларды зерттейді.','IT-компаниялар, банктердің цифрлық бөлімдері, дизайн студиялары, фриланс',['Шығармашылық пен технологияны біріктіреді','Портфолио дипломнан да маңызды','Қашықтан жұмыс мүмкін'],['Пікірлерге байланысты көп қайта жасау','Бәсекелестік жоғары, күшті портфолио керек']],
+ ru:['UX/UI-дизайнер','Проектирует удобные и красивые приложения и сайты, изучает пользователей.','IT-компании, цифровые отделы банков, дизайн-студии, фриланс',['Сочетает творчество и технологии','Портфолио важнее диплома','Можно работать удалённо'],['Много переделок по отзывам','Высокая конкуренция, нужно сильное портфолио']],
+ en:['UX/UI designer','Designs apps and websites that are easy and pleasant to use, and studies users.','Tech companies, banks’ digital teams, design studios, freelance',['Mixes creativity and technology','Portfolio matters more than a diploma','Remote work is possible'],['Lots of rework after feedback','Strong competition, needs a strong portfolio']]},
+{f:'it',s:'MI',i:'ATL',
+ kk:['Ойын әзірлеушісі','Компьютерлік және мобильді ойындардың механикасын, кодын, деңгейлерін жасайды.','Ойын студиялары, инди-командалар, өз жобаң, шетелдік компаниялар',['Хоббиің жұмысқа айналады','Халықаралық нарық','Командамен шығармашылық жұмыс'],['Жоба шығар алдында жүктеме өте көп','Қазақстанда студиялар әзірге аз']],
+ ru:['Разработчик игр','Создаёт механику, код и уровни компьютерных и мобильных игр.','Игровые студии, инди-команды, свой проект, зарубежные компании',['Хобби становится работой','Международный рынок','Творческая командная работа'],['Перед релизом огромная нагрузка','В Казахстане пока мало студий']],
+ en:['Game developer','Creates the mechanics, code and levels of computer and mobile games.','Game studios, indie teams, your own project, companies abroad',['Your hobby becomes your job','A global market','Creative teamwork'],['Crunch before release','Few studios in Kazakhstan so far']]},
+{f:'eng',s:'MF',i:'TL',
+ kk:['Құрылыс инженері','Ғимараттар, көпірлер, жолдарды есептеп, жобалайды және салуды бақылайды.','Құрылыс компаниялары, жобалау институттары, әкімдіктер, жол қызметтері',['Еңбегің ғасырлар бойы тұрады','Қазақстанда құрылыс көп, жұмыс табылады','Кеңсе мен нысан аралас'],['Нысанда ауа райына қарамай жұмыс','Қате жіберуге болмайды, жауапкершілік жоғары']],
+ ru:['Инженер-строитель','Рассчитывает и проектирует здания, мосты и дороги, контролирует строительство.','Строительные компании, проектные институты, акиматы, дорожные службы',['Твой труд стоит десятилетиями','В Казахстане много стройки, работа есть','Офис и объекты чередуются'],['Работа на объекте в любую погоду','Ошибки недопустимы, высокая ответственность']],
+ en:['Civil engineer','Calculates and designs buildings, bridges and roads, and supervises construction.','Construction firms, design institutes, city administrations, road services',['Your work lasts for decades','Lots of construction in Kazakhstan','A mix of office and site'],['Site work in any weather','No room for mistakes, high responsibility']]},
+{f:'eng',s:'MF',i:'TN',
+ kk:['Энергетик','Электр станциялары, желілер мен күн, жел энергиясы жүйелерін жобалап, басқарады.','Электр станциялары, энергетикалық компаниялар, KEGOC сияқты желі операторлары, өнеркәсіп',['Тұрақты, әрдайым керек сала','Жасыл энергия жылдам дамып келеді','Жалақысы тұрақты'],['Қауіпсіздік талаптары қатаң','Кейде алыс аймақтарда, вахтамен']],
+ ru:['Энергетик','Проектирует и обслуживает электростанции, сети, солнечные и ветровые установки.','Электростанции, энергокомпании, операторы сетей, промышленность',['Стабильная, всегда нужная сфера','Зелёная энергетика быстро растёт','Стабильная зарплата'],['Строгие требования безопасности','Иногда в отдалённых районах, вахтой']],
+ en:['Energy engineer','Designs and runs power plants, grids, and solar and wind systems.','Power plants, energy companies, grid operators, industry',['A stable field that is always needed','Green energy is growing fast','Steady pay'],['Strict safety rules','Sometimes remote sites or rotation work']]},
+{f:'eng',s:'MF',i:'TN',
+ kk:['Мұнай-газ инженері','Кен орындарын игеру, бұрғылау, өндіру және тасымалдау процестерін басқарады.','Мұнай-газ компаниялары, сервистік компаниялар, Атырау, Маңғыстау, Ақтөбе өңірлері',['Жалақысы жоғары','Халықаралық компанияларда жұмыс','Әлеуметтік пакет жақсы'],['Вахталық жұмыс, отбасынан алыста','Ауыр климат пен қауіпті жағдай']],
+ ru:['Инженер нефтегазового дела','Управляет разработкой месторождений, бурением, добычей и транспортировкой.','Нефтегазовые и сервисные компании, Атырауская, Мангистауская, Актюбинская области',['Высокая зарплата','Работа в международных компаниях','Хороший соцпакет'],['Вахта, вдали от семьи','Суровый климат и опасные условия']],
+ en:['Petroleum engineer','Runs field development, drilling, production and transport of oil and gas.','Oil and gas and service companies, mostly in western Kazakhstan',['High pay','Work with international companies','Good benefits'],['Rotation work far from family','Harsh climate and hazardous conditions']]},
+{f:'eng',s:'MF',i:'TL',
+ kk:['Робототехника инженері','Роботтар мен автоматтандырылған жүйелерді құрастырып, бағдарламалайды.','Зауыттар, логистика орталықтары, зерттеу орталықтары, стартаптар',['Болашақтың мамандығы','Механика, электроника мен кодты біріктіреді','Олимпиада мен жобалар тәжірибесі пайдалы'],['Қазақстанда нарығы әлі қалыптасып келеді','Көп пәнді терең білу керек']],
+ ru:['Инженер-робототехник','Конструирует и программирует роботов и автоматизированные системы.','Заводы, логистические центры, исследовательские центры, стартапы',['Профессия будущего','Объединяет механику, электронику и код','Пригодится опыт олимпиад и проектов'],['Рынок в Казахстане ещё формируется','Нужно глубоко знать много предметов']],
+ en:['Robotics engineer','Builds and programs robots and automated systems.','Factories, logistics centres, research centres, start-ups',['A career of the future','Combines mechanics, electronics and code','Olympiad and project experience helps'],['The market in Kazakhstan is still growing','You need depth in many subjects']]},
+{f:'eng',s:'MC',i:'AT',
+ kk:['Сәулетші','Ғимараттың сыртқы келбетін, ішкі кеңістігін және қала орталарын жобалайды.','Сәулет бюролары, құрылыс компаниялары, қала құрылысы бөлімдері, өз студияң',['Өнер мен инженерияның тоғысы','Еңбегің қаланың бет-бейнесін өзгертеді','Халықаралық байқауларға қатысу мүмкіндігі'],['Оқу ұзақ (5–6 жыл), шығармашылық емтихан бар','Тапсырыс берушімен келісу қиын болуы мүмкін']],
+ ru:['Архитектор','Проектирует облик зданий, внутренние пространства и городскую среду.','Архитектурные бюро, строительные компании, отделы градостроительства, своя студия',['На стыке искусства и инженерии','Твоя работа меняет облик города','Можно участвовать в международных конкурсах'],['Долгая учёба (5–6 лет), есть творческий экзамен','Согласования с заказчиком бывают трудными']],
+ en:['Architect','Designs buildings, interiors and city spaces.','Architecture firms, construction companies, urban planning offices, your own studio',['Where art meets engineering','Your work shapes the city','International competitions'],['Long study (5–6 years), with a creative exam','Agreeing with clients can be hard']]},
+{f:'eng',s:'MF',i:'T',
+ kk:['Ұшқыш','Жолаушылар немесе жүк ұшақтарын басқарады, ұшу қауіпсіздігіне жауап береді.','Әуе компаниялары, жүк тасымалы, санитарлық авиация',['Әлемді аралайсың','Мәртебелі, жоғары жалақылы','Халықаралық деңгейде сұраныс бар'],['Денсаулыққа қатаң талап, медициналық комиссия','Оқу қымбат, кесте тұрақсыз']],
+ ru:['Пилот','Управляет пассажирскими или грузовыми самолётами, отвечает за безопасность полёта.','Авиакомпании, грузовые перевозки, санитарная авиация',['Путешествуешь по миру','Престижно и высокооплачиваемо','Спрос в мире'],['Строгие требования к здоровью, медкомиссия','Дорогое обучение, нестабильный график']],
+ en:['Pilot','Flies passenger or cargo aircraft and is responsible for flight safety.','Airlines, cargo carriers, air ambulance',['You travel the world','Prestigious and well paid','Demand worldwide'],['Strict medical requirements','Expensive training, irregular schedule']]},
+{f:'med',s:'CB',i:'HN',
+ kk:['Дәрігер','Науқасты тексеріп, диагноз қояды, ем тағайындайды, ота жасайды.','Ауруханалар, емханалар, жеке клиникалар, жедел жәрдем, ғылыми орталықтар',['Адам өмірін сақтайсың','Қоғамда құрметті, әрдайым керек','Көп мамандану бағыты бар'],['Оқу ұзақ: 6 жыл + резидентура','Түнгі кезекшілік пен психологиялық жүктеме']],
+ ru:['Врач','Осматривает пациентов, ставит диагноз, назначает лечение, проводит операции.','Больницы, поликлиники, частные клиники, скорая помощь, научные центры',['Спасаешь жизни','Уважаемая и всегда нужная профессия','Много направлений специализации'],['Долгая учёба: 6 лет + резидентура','Ночные дежурства и психологическая нагрузка']],
+ en:['Doctor','Examines patients, makes diagnoses, prescribes treatment, operates.','Hospitals, clinics, private practices, ambulance services, research centres',['You save lives','Respected and always needed','Many specialties to choose from'],['Long training: 6 years plus residency','Night shifts and emotional strain']]},
+{f:'med',s:'CB',i:'HT',
+ kk:['Стоматолог','Тістерді емдейді, протез қояды, ауыз қуысының денсаулығын бақылайды.','Стоматологиялық клиникалар, емханалар, өз кабинетің',['Жеке практика ашуға болады','Табысы жақсы','Нәтиже бірден көрінеді'],['Қолдың дәлдігі мен төзімділік керек','Құрал-жабдық қымбат']],
+ ru:['Стоматолог','Лечит зубы, ставит протезы, следит за здоровьем полости рта.','Стоматологические клиники, поликлиники, свой кабинет',['Можно открыть частную практику','Хороший доход','Результат виден сразу'],['Нужна точность рук и выносливость','Дорогое оборудование']],
+ en:['Dentist','Treats teeth, fits prostheses and looks after oral health.','Dental clinics, polyclinics, your own practice',['You can open a private practice','Good income','Results are visible immediately'],['Needs steady hands and stamina','Expensive equipment']]},
+{f:'med',s:'CB',i:'H',
+ kk:['Мейірбике','Дәрігермен бірге науқасқа күтім жасайды, ем-шараларды орындайды.','Ауруханалар, емханалар, мектептер, шетелдік медициналық мекемелер',['Колледж немесе бакалавр арқылы тез бастауға болады','Шетелде сұраныс өте жоғары','Адамдарға күнделікті көмек'],['Физикалық және эмоциялық ауыр','Ауысымдық жұмыс']],
+ ru:['Медсестра / медбрат','Вместе с врачом ухаживает за пациентами и выполняет процедуры.','Больницы, поликлиники, школы, медучреждения за рубежом',['Можно быстро начать через колледж или бакалавриат','Очень высокий спрос за рубежом','Ежедневная помощь людям'],['Физически и эмоционально тяжело','Сменная работа']],
+ en:['Nurse','Cares for patients alongside doctors and carries out treatments.','Hospitals, clinics, schools, healthcare abroad',['Quick start through college or a bachelor’s','Very high demand abroad','You help people every day'],['Physically and emotionally demanding','Shift work']]},
+{f:'med',s:'CB',i:'NL',
+ kk:['Фармацевт','Дәрі жасайды, сапасын тексереді, дәріханада дұрыс қолдануға кеңес береді.','Дәріханалар, фармацевтикалық зауыттар, зертханалар, клиникалар',['Медицинамен байланысты, бірақ кезекшілігі аз','Өндіріс пен ғылымға жол бар','Тұрақты жұмыс'],['Дәріханада жалақы орташа','Жауапкершілігі жоғары, қате жіберуге болмайды']],
+ ru:['Фармацевт','Создаёт лекарства, проверяет их качество, консультирует в аптеке.','Аптеки, фармзаводы, лаборатории, клиники',['Связано с медициной, но меньше дежурств','Путь в производство и науку','Стабильная работа'],['Средняя зарплата в аптеке','Высокая ответственность, ошибки недопустимы']],
+ en:['Pharmacist','Develops medicines, checks their quality and advises customers in pharmacies.','Pharmacies, pharmaceutical plants, labs, clinics',['Linked to medicine with fewer night shifts','Paths into industry and research','Stable work'],['Average pay in retail pharmacies','High responsibility, no room for mistakes']]},
+{f:'med',s:'CB',i:'NH',
+ kk:['Ветеринар','Жануарларды емдейді, мал шаруашылығы мен азық-түлік қауіпсіздігін бақылайды.','Ветклиникалар, фермалар, ветеринарлық бақылау қызметтері, зоопарктер',['Жануарларды жақсы көретіндерге','Ауыл шаруашылығында сұраныс жоғары','Өз клиникаңды ашуға болады'],['Кейде ауыр, лас жұмыс','Жануар иелерімен эмоционалды жағдайлар']],
+ ru:['Ветеринар','Лечит животных, контролирует животноводство и безопасность продуктов.','Ветклиники, фермы, ветеринарный контроль, зоопарки',['Для тех, кто любит животных','Высокий спрос в сельском хозяйстве','Можно открыть свою клинику'],['Работа бывает тяжёлой и грязной','Эмоциональные ситуации с владельцами']],
+ en:['Veterinarian','Treats animals and oversees livestock health and food safety.','Vet clinics, farms, veterinary inspection, zoos',['For animal lovers','High demand in agriculture','You can open your own clinic'],['Can be hard, messy work','Emotional moments with owners']]},
+{f:'nat',s:'CB',i:'NL',
+ kk:['Биотехнолог','Тірі жасушалар мен микроорганизмдер арқылы дәрі, тамақ өнімдері, тыңайтқыш жасайды.','Зертханалар, фармацевтика, тамақ өнеркәсібі, ғылыми институттар',['Ғылымның алдыңғы шебі','Медицина мен ауыл шаруашылығында қолданылады','Шетелде оқу мен грант мүмкіндігі көп'],['Ғылыми жолда жалақы бірден жоғары емес','Магистратура, PhD жиі керек']],
+ ru:['Биотехнолог','С помощью клеток и микроорганизмов создаёт лекарства, продукты питания, удобрения.','Лаборатории, фармацевтика, пищевая промышленность, НИИ',['Передний край науки','Применяется в медицине и сельском хозяйстве','Много грантов и учёбы за рубежом'],['В науке зарплата растёт не сразу','Часто нужна магистратура или PhD']],
+ en:['Biotechnologist','Uses cells and microorganisms to make medicines, foods and fertilisers.','Labs, pharmaceuticals, food industry, research institutes',['The cutting edge of science','Used in medicine and agriculture','Many grants and study-abroad options'],['Research pay starts modest','Often needs a master’s or PhD']]},
+{f:'nat',s:'BG',i:'N',
+ kk:['Эколог','Ауа, су, топырақтың жағдайын зерттеп, ластануды азайту жолдарын ұсынады.','Кәсіпорындардың экология бөлімдері, мемлекеттік органдар, халықаралық ұйымдар, ғылыми орталықтар',['Табиғатқа нақты пайда','Заң талабына байланысты кәсіпорындарда сұраныс өсуде','Далалық экспедициялар'],['Жалақы салаға байланысты әртүрлі','Шешімдерге әсер ету қиын болуы мүмкін']],
+ ru:['Эколог','Изучает состояние воздуха, воды и почвы, предлагает способы снизить загрязнение.','Экологические отделы предприятий, госорганы, международные организации, научные центры',['Реальная польза природе','Спрос на предприятиях растёт из-за требований закона','Полевые экспедиции'],['Зарплата сильно зависит от отрасли','Бывает трудно влиять на решения']],
+ en:['Ecologist','Studies air, water and soil and proposes ways to cut pollution.','Company environmental teams, government, international organisations, research centres',['Real benefit to nature','Growing demand as rules tighten','Field expeditions'],['Pay varies a lot by sector','It can be hard to influence decisions']]},
+{f:'nat',s:'CB',i:'N',
+ kk:['Агроном','Егін өсіру технологиясын таңдап, өнімділікті арттырады, топырақ пен өсімдікті бақылайды.','Агрофирмалар, фермерлік шаруашылықтар, агротехнология компаниялары, ғылыми станциялар',['Жамбыл облысында ауыл шаруашылығы маңызды сала','Агротехнология (дрондар, датчиктер) дамып келеді','Мемлекеттік қолдау бағдарламалары бар'],['Маусымдық, далада жұмыс','Ауа райына тәуелді']],
+ ru:['Агроном','Подбирает технологии выращивания культур, повышает урожайность, следит за почвой и растениями.','Агрофирмы, фермерские хозяйства, агротех-компании, опытные станции',['Сельское хозяйство важно для Жамбылской области','Развиваются агротехнологии: дроны, датчики','Есть госпрограммы поддержки'],['Сезонная работа в поле','Зависит от погоды']],
+ en:['Agronomist','Chooses crop technologies, raises yields and monitors soil and plants.','Agribusinesses, farms, agri-tech companies, research stations',['Farming matters a lot in the Zhambyl region','Agri-tech (drones, sensors) is growing','Government support programmes'],['Seasonal field work','Weather-dependent']]},
+{f:'soc',s:'BG',i:'HW',
+ kk:['Психолог','Адамдарға эмоция, қарым-қатынас, стресс пен қиындықтарды жеңуге көмектеседі.','Мектептер, клиникалар, компаниялардың HR бөлімдері, жеке практика, онлайн кеңес',['Адамдардың өміріне нақты әсер','Онлайн жұмыс мүмкін','Сұраныс жыл сайын өсуде'],['Эмоционалдық шаршау','Тәжірибе мен клиенттер базасын жинау уақыт алады']],
+ ru:['Психолог','Помогает людям справляться с эмоциями, отношениями, стрессом и трудностями.','Школы, клиники, HR-отделы компаний, частная практика, онлайн-консультации',['Реально влияешь на жизнь людей','Можно работать онлайн','Спрос растёт с каждым годом'],['Эмоциональное выгорание','Нужно время, чтобы набрать опыт и клиентов']],
+ en:['Psychologist','Helps people cope with emotions, relationships, stress and hard times.','Schools, clinics, company HR teams, private practice, online counselling',['A real impact on people’s lives','Online work is possible','Demand grows every year'],['Emotional burnout','It takes time to build experience and clients']]},
+{f:'bus',s:'MG',i:'BL',
+ kk:['Экономист, қаржыгер','Нарықты, ақша ағынын, компания қаржысын талдап, болжам жасайды.','Банктер, инвестициялық компаниялар, Ұлттық банк, министрліктер, ірі компаниялар',['Кез келген салада керек','Мансаптық өсу жолы анық','Халықаралық сертификаттар (ACCA, CFA) мүмкіндік ашады'],['Түлектер көп, бәсекелестік жоғары','Есеп беру кезеңінде жүктеме көп']],
+ ru:['Экономист, финансист','Анализирует рынки, денежные потоки и финансы компаний, делает прогнозы.','Банки, инвестиционные компании, Нацбанк, министерства, крупные компании',['Нужен в любой отрасли','Понятный карьерный рост','Международные сертификаты (ACCA, CFA) открывают двери'],['Много выпускников, высокая конкуренция','Высокая нагрузка в отчётный период']],
+ en:['Economist, finance specialist','Analyses markets, cash flows and company finances, and makes forecasts.','Banks, investment firms, the National Bank, ministries, large companies',['Needed in every sector','A clear career ladder','Global certificates (ACCA, CFA) open doors'],['Many graduates, strong competition','Heavy workload at reporting time']]},
+{f:'bus',s:'MG',i:'L',
+ kk:['Бухгалтер, аудитор','Компанияның кірісі мен шығысын есептейді, салық есебін жүргізеді, тексереді.','Кез келген компания, аудиторлық фирмалар, мемлекеттік мекемелер, фриланс',['Әрдайым керек, тұрақты','Бірнеше компанияға қашықтан қызмет көрсетуге болады','ACCA сертификаты халықаралық жол ашады'],['Ұқыптылық пен зейін керек','Бағдарламалар рутинаны автоматтандыруда']],
+ ru:['Бухгалтер, аудитор','Ведёт учёт доходов и расходов компании, налоговую отчётность, проводит проверки.','Любые компании, аудиторские фирмы, госучреждения, фриланс',['Всегда нужен, стабильно','Можно удалённо вести несколько компаний','Сертификат ACCA открывает международный путь'],['Нужны аккуратность и внимательность','Программы автоматизируют рутину']],
+ en:['Accountant, auditor','Keeps a company’s income, expenses and tax records, and audits them.','Any company, audit firms, public institutions, freelance',['Always needed and stable','You can serve several companies remotely','ACCA opens international paths'],['Needs precision and attention','Software is automating routine work']]},
+{f:'bus',s:'MG',i:'BWA',
+ kk:['Маркетолог','Тауар мен брендті адамдарға жеткізу жолдарын ойлап табады: жарнама, SMM, зерттеу.','Компаниялардың маркетинг бөлімдері, агенттіктер, интернет-дүкендер, өз бизнесің',['Шығармашылық пен талдау қатар','Әр салада керек','Нәтиже сандардан көрінеді'],['Трендтер тез өзгереді','Нәтижеге қысым көп']],
+ ru:['Маркетолог','Придумывает, как донести товар и бренд до людей: реклама, SMM, исследования.','Отделы маркетинга, агентства, интернет-магазины, свой бизнес',['Творчество и аналитика вместе','Нужен в каждой сфере','Результат виден в цифрах'],['Тренды быстро меняются','Сильное давление на результат']],
+ en:['Marketer','Finds ways to bring products and brands to people: ads, social media, research.','Marketing teams, agencies, online shops, your own business',['Creativity plus analysis','Needed in every industry','Results show in numbers'],['Trends change quickly','Pressure to deliver results']]},
+{f:'bus',s:'MG',i:'BH',
+ kk:['Менеджер, кәсіпкер','Команданы, жобаны немесе өз бизнесін басқарады, шешім қабылдайды.','Компаниялар, стартаптар, өз кәсібің, мемлекеттік жобалар',['Табыс шегі жоқ','Шешім қабылдау еркіндігі','Адамдармен көп жұмыс'],['Тәуекел және жауапкершілік','Жұмыс уақыты шектеусіз болуы мүмкін']],
+ ru:['Менеджер, предприниматель','Управляет командой, проектом или своим бизнесом, принимает решения.','Компании, стартапы, свой бизнес, государственные проекты',['Доход не ограничен','Свобода принимать решения','Много работы с людьми'],['Риск и ответственность','Рабочий день может быть ненормированным']],
+ en:['Manager, entrepreneur','Leads a team, project or own business and makes decisions.','Companies, start-ups, your own business, public projects',['No ceiling on income','Freedom to decide','Lots of work with people'],['Risk and responsibility','Hours can be unlimited']]},
+{f:'bus',s:'MG',i:'LB',
+ kk:['Логист','Жүктің қоймадан тұтынушыға дейін тез әрі арзан жетуін ұйымдастырады.','Көлік-логистика компаниялары, маркетплейстер, порттар, өндіріс',['Қазақстан транзиттік ел, сұраныс өсуде','Ағылшын тілімен халықаралық жұмыс','Нақты, практикалық мамандық'],['Күтпеген жағдайлар, стресс','Әртүрлі уақыт белдеулерімен жұмыс']],
+ ru:['Логист','Организует быструю и недорогую доставку груза от склада до покупателя.','Транспортно-логистические компании, маркетплейсы, порты, производство',['Казахстан — транзитная страна, спрос растёт','Международная работа с английским','Конкретная практическая профессия'],['Непредвиденные ситуации, стресс','Работа с разными часовыми поясами']],
+ en:['Logistics specialist','Organises fast, low-cost delivery of goods from warehouse to customer.','Transport and logistics firms, marketplaces, ports, manufacturing',['Kazakhstan is a transit country, demand is rising','International work with English','A concrete, practical job'],['Surprises and stress','Working across time zones']]},
+{f:'law',s:'HL',i:'JW',
+ kk:['Заңгер','Адамдар мен ұйымдардың құқығын қорғайды, келісімшарт жасайды, сотта өкілдік етеді.','Заң фирмалары, компаниялардың заң бөлімдері, сот, прокуратура, нотариат',['Беделді, әр салада керек','Мемлекеттік және жеке секторда жол ашық','Әділдікті қорғауға үлес'],['Заңдар жиі өзгереді, үнемі оқу','Басында бәсекелестік жоғары']],
+ ru:['Юрист','Защищает права людей и организаций, составляет договоры, представляет в суде.','Юридические фирмы, юротделы компаний, суды, прокуратура, нотариат',['Престижно, нужен везде','Открыт путь в госсектор и частный сектор','Вклад в справедливость'],['Законы часто меняются, нужно постоянно учиться','Высокая конкуренция в начале']],
+ en:['Lawyer','Protects the rights of people and organisations, drafts contracts, represents clients in court.','Law firms, in-house legal teams, courts, prosecutor’s office, notaries',['Prestigious and needed everywhere','Paths in both public and private sectors','You help uphold justice'],['Laws change often, so you keep studying','Tough competition early on']]},
+{f:'law',s:'HL',i:'JB',
+ kk:['Мемлекеттік қызметші','Министрліктер мен әкімдіктерде мемлекеттік саясатты іске асырады, бағдарламалар әзірлейді.','Министрліктер, әкімдіктер, агенттіктер, мемлекеттік компаниялар',['Тұрақтылық және әлеуметтік кепілдік','Елдің дамуына тікелей үлес','Мансаптық баспалдақ анық'],['Бюрократия, құжат көп','Жалақы бизнестен төмен болуы мүмкін']],
+ ru:['Госслужащий','Реализует государственную политику в министерствах и акиматах, разрабатывает программы.','Министерства, акиматы, агентства, госкомпании',['Стабильность и социальные гарантии','Прямой вклад в развитие страны','Понятная карьерная лестница'],['Бюрократия, много документов','Зарплата может быть ниже, чем в бизнесе']],
+ en:['Civil servant','Puts public policy into practice in ministries and city administrations and develops programmes.','Ministries, city administrations, agencies, state companies',['Stability and social guarantees','A direct contribution to the country','A clear career ladder'],['Bureaucracy and paperwork','Pay may be lower than in business']]},
+{f:'intl',s:'FH',i:'WJ',
+ kk:['Халықаралық қатынастар маманы','Елдер арасындағы саясат, дипломатия, экономикалық ынтымақтастықпен айналысады.','СІМ, елшіліктер, халықаралық ұйымдар (БҰҰ т.б.), ірі компаниялар, сараптама орталықтары',['Шетелде жұмыс пен сапар','Бірнеше тіл білу артықшылық береді','Беделді мансап'],['Бәсекелестік өте жоғары','Мемлекеттік қызметке ену ұзақ процесс']],
+ ru:['Специалист по международным отношениям','Занимается политикой, дипломатией и экономическим сотрудничеством между странами.','МИД, посольства, международные организации (ООН и др.), крупные компании, аналитические центры',['Работа и поездки за рубежом','Знание нескольких языков — преимущество','Престижная карьера'],['Очень высокая конкуренция','Поступление на госслужбу — долгий процесс']],
+ en:['International relations specialist','Works on policy, diplomacy and economic cooperation between countries.','Foreign ministry, embassies, international organisations (UN etc.), large companies, think tanks',['Work and travel abroad','Several languages are a strong advantage','A prestigious career'],['Very strong competition','Getting into public service takes a long time']]},
+{f:'intl',s:'FH',i:'W',
+ kk:['Аудармашы','Мәтін мен сөзді бір тілден екінші тілге дәл жеткізеді, ілеспе аударма жасайды.','Аударма агенттіктері, халықаралық компаниялар, баспалар, фриланс',['Қашықтан, еркін кестемен','Тілдер мен мәдениеттермен жұмыс','Ілеспе аудармашыға жалақы жоғары'],['Машиналық аударма бәсекелес','Тапсырыс тұрақсыз болуы мүмкін']],
+ ru:['Переводчик','Точно передаёт тексты и речь с одного языка на другой, делает синхронный перевод.','Бюро переводов, международные компании, издательства, фриланс',['Удалённо, свободный график','Работа с языками и культурами','Синхронисты хорошо зарабатывают'],['Конкуренция с машинным переводом','Заказы бывают нестабильными']],
+ en:['Translator, interpreter','Carries texts and speech accurately between languages, including simultaneous interpreting.','Translation agencies, international companies, publishers, freelance',['Remote and flexible','Work with languages and cultures','Interpreters earn well'],['Competition from machine translation','Orders can be irregular']]},
+{f:'intl',s:'FG',i:'WB',
+ kk:['Туризм менеджері','Турлар ұйымдастырады, қонақүй мен туристік бағыттарды басқарады.','Туристік агенттіктер, қонақүйлер, әуе компаниялары, туризм басқармалары',['Саяхат пен адамдармен қарым-қатынас','Қазақстанда туризм дамып келеді','Тілдер көп пайдаланылады'],['Маусымдық жүктеме','Демалыс күндері жұмыс']],
+ ru:['Менеджер по туризму','Организует туры, управляет гостиницами и туристическими направлениями.','Турагентства, гостиницы, авиакомпании, управления туризма',['Путешествия и общение','Туризм в Казахстане развивается','Много практики языков'],['Сезонная нагрузка','Работа в выходные']],
+ en:['Tourism manager','Organises tours and manages hotels and destinations.','Travel agencies, hotels, airlines, tourism offices',['Travel and lots of people','Tourism in Kazakhstan is growing','Plenty of language practice'],['Seasonal peaks','Weekend work']]},
+{f:'edu',s:'SUB',i:'HW',
+ kk:['Мұғалім','Балаларды оқытып, тәрбиелейді, сабақ жоспарлайды, олимпиадаға дайындайды.','Мектептер, лицейлер, колледждер, оқу орталықтары, онлайн платформалар',['Әр елді мекенде керек, жұмыс табылады','Педагогикалық мамандыққа грант көп','Жазғы демалыс ұзақ'],['Құжат пен тексеру жұмысы көп','Эмоционалды жүктеме']],
+ ru:['Учитель','Учит и воспитывает детей, планирует уроки, готовит к олимпиадам.','Школы, лицеи, колледжи, учебные центры, онлайн-платформы',['Нужен в каждом населённом пункте','Много грантов на педагогические специальности','Длинный летний отпуск'],['Много документов и проверок','Эмоциональная нагрузка']],
+ en:['Teacher','Teaches and raises children, plans lessons, prepares students for olympiads.','Schools, lyceums, colleges, learning centres, online platforms',['Needed in every town','Many grants for teaching degrees','Long summer holiday'],['Lots of paperwork and marking','Emotional load']]},
+{f:'art',s:'CR',i:'AB',
+ kk:['Графикалық дизайнер','Логотип, жарнама, кітап, сайт пен қаптаманың көрінісін жасайды.','Дизайн студиялары, жарнама агенттіктері, баспалар, IT-компаниялар, фриланс',['Шығармашылық жұмыс','Портфолио арқылы әлемдік тапсырыс','Қашықтан жұмыс'],['Тапсырыс берушінің пікірімен жиі өзгерту','Табыс басында тұрақсыз']],
+ ru:['Графический дизайнер','Создаёт логотипы, рекламу, книги, внешний вид сайтов и упаковки.','Дизайн-студии, рекламные агентства, издательства, IT-компании, фриланс',['Творческая работа','Заказы со всего мира через портфолио','Удалённая работа'],['Частые правки по мнению заказчика','Нестабильный доход в начале']],
+ en:['Graphic designer','Creates logos, ads, books, and the look of websites and packaging.','Design studios, ad agencies, publishers, tech companies, freelance',['Creative work','Clients worldwide through your portfolio','Remote work'],['Frequent changes from clients','Unstable income at first']]},
+{f:'art',s:'CR',i:'WJ',
+ kk:['Журналист','Жаңалық жинап, мақала, репортаж, подкаст, видео дайындайды.','БАҚ, телеарналар, онлайн басылымдар, компаниялардың баспасөз қызметтері, блог',['Қоғамға әсер ету','Қызықты адамдармен кездесу','Цифрлық медиада жаңа мүмкіндіктер'],['Тұрақсыз кесте, дедлайндар','Табыс басылымға байланысты']],
+ ru:['Журналист','Собирает новости, готовит статьи, репортажи, подкасты и видео.','СМИ, телеканалы, онлайн-издания, пресс-службы компаний, блог',['Влияние на общество','Встречи с интересными людьми','Новые возможности в цифровых медиа'],['Ненормированный график, дедлайны','Доход зависит от издания']],
+ en:['Journalist','Gathers news and produces articles, reports, podcasts and videos.','Media outlets, TV, online publications, press offices, blogs',['Influence on society','Meeting interesting people','New openings in digital media'],['Irregular hours and deadlines','Income depends on the outlet']]},
+{f:'art',s:'CR',i:'AT',
+ kk:['Видеограф, режиссер','Бейне түсіріп, монтаждайды: жарнама, фильм, клип, YouTube мазмұны.','Продакшн-студиялар, телеарналар, агенттіктер, өз арнаң',['Шығармашылық еркіндік','Әлеуметтік желілер арқылы сұраныс жоғары','Өз жобаңды бастауға болады'],['Құрал-жабдық қымбат','Жобадан жобаға табыс']],
+ ru:['Видеограф, режиссёр','Снимает и монтирует видео: реклама, фильмы, клипы, контент для YouTube.','Продакшн-студии, телеканалы, агентства, свой канал',['Творческая свобода','Высокий спрос из-за соцсетей','Можно запустить свой проект'],['Дорогое оборудование','Доход от проекта к проекту']],
+ en:['Videographer, director','Shoots and edits video: ads, films, music videos, YouTube content.','Production studios, TV channels, agencies, your own channel',['Creative freedom','High demand thanks to social media','You can start your own project'],['Expensive gear','Project-to-project income']]}
+];
+const PATH=[
+ [{kk:'Өзіңді таны',ru:'Узнай себя',en:'Know yourself'},{kk:'Қызығушылық пен қабілетті анықта: төмендегі таңдау немесе eduser.app профтесті',ru:'Определи интересы и способности: выбор ниже или профтест на eduser.app',en:'Find your interests and strengths: the picker below or the eduser.app career test'},'#careers'],
+ [{kk:'Мамандықпен таныс',ru:'Изучи профессии',en:'Explore careers'},{kk:'Мамандықтың не істейтінін, қайда оқытылатынын біл',ru:'Узнай, чем занимается специалист и где этому учат',en:'Learn what each career does and where it is taught'},'#profList'],
+ [{kk:'ҰБТ пәндерін таңда',ru:'Выбери предметы ЕНТ',en:'Pick UNT subjects'},{kk:'Мамандыққа сай бейіндік пәндер комбинациясы',ru:'Комбинация профильных предметов под профессию',en:'The profile subject pair that fits the career'},'#profList'],
+ [{kk:'ЖОО мен грант',ru:'Вуз и грант',en:'University and grant'},{kk:'Өту балдары мен гранттарды eduser.app-та тексер',ru:'Проверь проходные баллы и гранты на eduser.app',en:'Check pass scores and grants on eduser.app'},'https://eduser.app']
+];
+const STEPS=[
+ [{kk:'Тест тапсыр',ru:'Пройди тесты',en:'Take the tests'},{kk:'MBTI және Гарднер тесттерінің нәтижесін сақта',ru:'Сохрани результаты тестов MBTI и Гарднера',en:'Save your MBTI and Gardner results'}],
+ [{kk:'Жазыл',ru:'Запишись',en:'Book'},{kk:'Telegram арқылы ыңғайлы уақытты келіс',ru:'Договорись о времени через Telegram',en:'Agree on a time via Telegram'}],
+ [{kk:'Талда',ru:'Разбери результаты',en:'Review'},{kk:'Нәтиже бойынша университет пен бағыт тізімін құрамыз',ru:'По результатам составим список вузов и направлений',en:'We build a list of universities and fields from your results'}],
+ [{kk:'Жоспар құр',ru:'Составь план',en:'Make a plan'},{kk:'Емтихандар, олимпиадалар, портфолио бойынша қадамдар',ru:'Шаги по экзаменам, олимпиадам и портфолио',en:'Steps for exams, olympiads and your portfolio'}]
+];
+
+/* ---- render ---- */
+const $=id=>document.getElementById(id);
+const st={ac:'all',ec:'all',oc:'all',q:''};
+const chips=(el,list,key)=>{el.innerHTML=['all',...new Set(list.map(i=>i.c))].map(c=>`<button class="chip" data-k="${key}" data-v="${c}" aria-pressed="${st[key]===c}">${c==='all'?u().all:L(C[c])}</button>`).join('')};
+const lnk=(href,t)=>href?`<a class="lnk" href="${esc(href)}"${href[0]==='#'?'':' target="_blank" rel="noopener"'}>${esc(L(t))} →</a>`:'';
+
+function drawAnn(){
+ chips($('annChips'),ANN,'ac');
+ const q=st.q.toLowerCase();
+ const l=ANN.filter(a=>(st.ac==='all'||a.c===st.ac)&&(!q||(L(a.t)+' '+L(a.x)).toLowerCase().includes(q))).sort((a,b)=>(b.pin||0)-(a.pin||0)||b.d.localeCompare(a.d));
+ $('annList').innerHTML=l.length?l.map(a=>`<article class="a${a.pin?' pin':''}"><div class="dot"></div><div><time datetime="${a.d}">${fmt(a.d)}</time> <span class="tag">${esc(L(C[a.c]))}</span>${a.pin?` <span class="tag">${u().imp}</span>`:''}<h3>${esc(L(a.t))}</h3><p>${esc(L(a.x))}</p>${lnk(a.ln,a.lt)}</div></article>`).join(''):`<div class="empty">${u().none}</div>`;
+}
+function drawEv(){
+ chips($('evChips'),EV,'ec');
+ const f=EV.filter(e=>st.ec==='all'||e.c===st.ec);
+ const up=f.filter(e=>days(e.d)>=0).sort((a,b)=>a.d.localeCompare(b.d));
+ const past=f.filter(e=>days(e.d)<0).sort((a,b)=>b.d.localeCompare(a.d));
+ $('evList').innerHTML=up.length?up.map(e=>{const n=days(e.d),d=pd(e.d);const s=n===0?u().today:n===1?u().tom:u().left(n);
+  return `<article class="e">${e.img?`<a href="${esc(e.img)}" target="_blank" rel="noopener" class="pic"><img src="${esc(e.img)}" alt="${esc(L(e.t))}, ${u().poster}" loading="lazy"></a>`:''}<div class="cal"><b>${d.getDate()}</b><span>${u().MON[d.getMonth()]}</span></div><div><span class="tag">${esc(L(C[e.c]))}</span><h3 style="margin-top:6px">${esc(L(e.t))}</h3><p>${esc(L(e.x))}</p><div class="meta">${u().WD[d.getDay()]}${e.tm?', '+esc(e.tm):''} · ${esc(L(e.w))}${e.who?' · '+esc(L(e.who)):''}<br><span class="${n<=14?'soon':''}">${s}</span></div>${lnk(e.ln,e.lt)}${lnk(e.ln2,e.lt2)}</div></article>`}).join(''):`<div class="empty">${u().none}</div>`;
+ $('pastN').textContent=past.length;
+ $('evPast').innerHTML=past.map(e=>`<div class="pr2"><time datetime="${e.d}">${fmt(e.d)}</time><div><span class="tag">${esc(L(C[e.c]))}</span><h4 style="margin-top:4px">${esc(L(e.t))}</h4><p>${esc(L(e.x))}${e.who?' · '+esc(L(e.who)):''}</p>${e.img?lnk(e.img,{kk:'Афишаны көру',ru:'Смотреть афишу',en:'View poster'}):''}${lnk(e.ln,e.lt)}</div></div>`).join('');
+}
+function drawOp(){
+ chips($('opChips'),OP,'oc');
+ const l=OP.filter(o=>st.oc==='all'||o.c===st.oc).sort((a,b)=>(a.dl||'9').localeCompare(b.dl||'9'));
+ $('opList').innerHTML=l.map(o=>{const n=o.dl?days(o.dl):null;
+  const dl=o.dl?(n<0?u().dlPast:u().dl(fmt(o.dl),n)):u().open;
+  return `<article class="o"><span class="tag" style="align-self:start">${esc(L(C[o.c]))}</span><h3>${esc(L(o.t))}</h3><p>${esc(L(o.x))}</p><div class="who">${u().who} ${esc(L(o.who))}</div>${o.dl?`<div class="dl${n>=0&&n<=30?' hot':''}">${dl}</div>`:''}</article>`}).join('');
+}
+const sel=new Set();let pf='all';
+const P=p=>p[lang]||p.kk;
+function drawProf(){
+ $('intChips').innerHTML=Object.entries(INT).map(([k,v])=>`<button class="chip" data-int="${k}" aria-pressed="${sel.has(k)}">${L(v)}</button>`).join('');
+ $('fChips').innerHTML=['all',...new Set(PROF.map(p=>p.f))].map(f=>`<button class="chip" data-pf="${f}" aria-pressed="${pf===f}">${f==='all'?u().all:L(F[f])}</button>`).join('');
+ const q=($('pq').value||'').toLowerCase();
+ const sc=p=>[...p.i].filter(c=>sel.has(c)).length;
+ const l=PROF.filter(p=>(pf==='all'||p.f===pf)&&(!q||[...P(p).flat(),L(F[p.f]),L(S[p.s])].join(' ').toLowerCase().includes(q))).map(p=>[p,sc(p)]).sort((a,b)=>b[1]-a[1]);
+ $('pcount').textContent=u().count(l.length);
+ $('profList').innerHTML=l.length?l.map(([p,m])=>{const[n,x,w,pr,co]=P(p);return `<article class="pr${m?' m':''}"><span class="tag" style="align-self:start">${L(F[p.f])}</span><h3>${n}</h3><p>${x}</p><div class="unt">${u().unt} <b>${L(S[p.s])}</b></div>${m?`<div class="fit">${u().fit} ${[...p.i].filter(c=>sel.has(c)).map(c=>L(INT[c]).toLowerCase()).join(', ')}</div>`:''}<details><summary>${u().more}</summary><h4>${u().where}</h4><p>${w}</p><div class="pc"><div><h4 class="plus">${u().pros}</h4><ul>${pr.map(t=>`<li>${t}</li>`).join('')}</ul></div><div><h4 class="minus">${u().cons}</h4><ul>${co.map(t=>`<li>${t}</li>`).join('')}</ul></div></div></details></article>`}).join(''):`<div class="empty">${u().none}</div>`;
+}
+function drawStats(){
+ const up=EV.filter(e=>days(e.d)>0).sort((a,b)=>a.d.localeCompare(b.d));
+ const open=OP.filter(o=>!o.dl||days(o.dl)>=0).length;
+ const nx=up[0];
+ $('stats').innerHTML=[[up.length,u().up],[open,u().opn],[nx?fmt(nx.d):'—',nx?u().next+' '+esc(L(nx.t)):u().noev]].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+}
+function drawFixed(){
+ $('path').innerHTML=PATH.map((s,i)=>`<a class="pa" href="${s[2]}"${s[2][0]==='#'?'':' target="_blank" rel="noopener"'}><i>${i+1}</i><div><b>${L(s[0])}</b><span>${L(s[1])}</span></div></a>`).join('');
+ $('steps').innerHTML=STEPS.map((s,i)=>`<div class="st"><i>${i+1}</i><div><b>${L(s[0])}</b><span>${L(s[1])}</span></div></div>`).join('');
+ document.querySelectorAll('[data-i]').forEach(el=>{if(el.dataset.kk===undefined)el.dataset.kk=el.innerHTML;const t=I18N[el.dataset.i];el.innerHTML=lang==='kk'||!t?el.dataset.kk:t[lang]});
+ document.querySelectorAll('.blank').forEach(el=>el.textContent=u().blank);
+ $('q').placeholder=u().q;$('qq').placeholder={kk:'Университетті іздеу…',ru:'Поиск университета…',en:'Search universities…'}[lang];$('pq').placeholder=u().pq;
+ document.documentElement.lang=lang==='kk'?'kk':lang;
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+}
+const RES={"kpis": [["1520", {"kk": "ең жоғары SAT балы", "ru": "лучший балл SAT", "en": "top SAT score"}, {"kk": "былтыр 1430", "ru": "в прошлом году 1430", "en": "last year 1430"}], ["8.5", {"kk": "ең жоғары IELTS балы", "ru": "лучший балл IELTS", "en": "top IELTS score"}, {"kk": "былтыр 7.5", "ru": "в прошлом году 7.5", "en": "last year 7.5"}], ["378", {"kk": "оқушы кәсіби бағдар жұмысымен қамтылды", "ru": "учеников охвачено профориентацией", "en": "students reached by career guidance"}, {"kk": "2025–2026", "ru": "2025–2026", "en": "2025–2026"}]], "bars": [[{"kk": "IELTS тапсырғандар", "ru": "Сдали IELTS", "en": "Took IELTS"}, 30, 27], [{"kk": "IELTS 6.5+", "ru": "IELTS 6.5+", "en": "IELTS 6.5+"}, 26, 26], [{"kk": "IELTS 7.0+", "ru": "IELTS 7.0+", "en": "IELTS 7.0+"}, 15, 18], [{"kk": "IELTS 7.5+", "ru": "IELTS 7.5+", "en": "IELTS 7.5+"}, 4, 11], [{"kk": "SAT 1400+", "ru": "SAT 1400+", "en": "SAT 1400+"}, 3, 7], [{"kk": "SAT 1450+", "ru": "SAT 1450+", "en": "SAT 1450+"}, 0, 4], [{"kk": "SAT 1500+", "ru": "SAT 1500+", "en": "SAT 1500+"}, 0, 2]], "offers": [["UNIST", {"kk": "Оңтүстік Корея", "ru": "Южная Корея", "en": "South Korea"}, {"kk": "100% грант", "ru": "100% грант", "en": "100% scholarship"}, 1], ["Harbin Institute of Technology", {"kk": "Қытай", "ru": "Китай", "en": "China"}, {"kk": "100% грант", "ru": "100% грант", "en": "100% scholarship"}, 1], ["VinUniversity", {"kk": "Вьетнам", "ru": "Вьетнам", "en": "Vietnam"}, {"kk": "100% грант", "ru": "100% грант", "en": "100% scholarship"}, 1], ["Drexel University", {"kk": "АҚШ", "ru": "США", "en": "USA"}, {"kk": "66% грант", "ru": "66% грант", "en": "66% scholarship"}, 0], ["CUHK Shenzhen", {"kk": "Қытай", "ru": "Китай", "en": "China"}, {"kk": "50% грант", "ru": "50% грант", "en": "50% scholarship"}, 0], ["Taylor’s University (2)", {"kk": "Малайзия", "ru": "Малайзия", "en": "Malaysia"}, {"kk": "25% жеңілдік", "ru": "скидка 25%", "en": "25% discount"}, 0], ["University of Manchester", {"kk": "Ұлыбритания", "ru": "Великобритания", "en": "UK"}, {"kk": "Шақырту", "ru": "Приглашение", "en": "Offer"}, 0]], "ach": [["3", {"kk": "оқушы GPSI бағдарламасына грант жеңіп алды", "ru": "ученика выиграли грант на программу GPSI", "en": "students won GPSI scholarships"}], ["2", {"kk": "оқушы HKU жазғы лагеріне грант алды", "ru": "ученика получили грант в летний лагерь HKU", "en": "students won HKU summer camp grants"}], ["2", {"kk": "оқушы RSI (MIT) бағдарламасына қабылданды", "ru": "ученика приняты в программу RSI (MIT)", "en": "students admitted to RSI (MIT)"}], ["2", {"kk": "оқушы KAIST (Оңтүстік Корея)", "ru": "ученика — KAIST (Южная Корея)", "en": "students: KAIST (South Korea)"}]], "unis": ["MNU", "SDU", "KIMEP", "NYU Abu Dhabi", "HKUST", "CUHK Shenzhen", "CityU", "PolyU", "EduHK", "SUSTech", "VinUniversity", "Xiamen University"]};
+function drawRes(){
+ $('kpis').innerHTML=RES.kpis.map(([b,l,i])=>`<div class="kp"><b>${b}</b><span>${L(l)}</span><i>${L(i)}</i></div>`).join('');
+ const mx=Math.max(...RES.bars.map(b=>Math.max(b[1],b[2])));
+ $('bars').innerHTML=RES.bars.map(([l,a,b])=>`<div class="br"><span class="lab">${L(l)}</span><div class="bt"><i style="width:${a/mx*85}%"></i>${a}</div><div class="bt b"><i style="width:${b/mx*85}%"></i><b>${b}</b></div></div>`).join('');
+ document.querySelector('#offers tbody').innerHTML=RES.offers.map(([n,c,f,full])=>`<tr><td>${n}</td><td>${L(c)}</td><td class="${full?'full':''}">${L(f)}</td></tr>`).join('');
+ $('ach').innerHTML=RES.ach.map(([b,l])=>`<li><b>${b}</b><span>${L(l)}</span></li>`).join('');
+ $('unis').innerHTML=RES.unis.map(n=>`<span>${n}</span>`).join('');
+}
+const QS=[["1", "Massachusetts Institute of Technology (MIT)", "US"], ["=2", "Imperial College London", "UK"], ["=2", "Stanford University", "US"], ["4", "University of Oxford", "UK"], ["5", "Harvard University", "US"], ["6", "University of Cambridge", "UK"], ["7", "California Institute of Technology (Caltech)", "US"], ["=8", "ETH Zurich", "CH"], ["=8", "UCL", "UK"], ["10", "National University of Singapore (NUS)", "SG"], ["11", "The University of Hong Kong", "HK"], ["12", "Nanyang Technological University (NTU Singapore)", "SG"], ["13", "Peking University", "CN"], ["14", "Tsinghua University", "CN"], ["15", "University of Pennsylvania", "US"], ["=16", "Cornell University", "US"], ["=16", "Yale University", "US"], ["18", "The Chinese University of Hong Kong (CUHK)", "HK"], ["19", "UNSW Sydney", "AU"], ["=20", "Johns Hopkins University", "US"], ["=20", "University of California, Berkeley", "US"], ["=22", "EPFL", "CH"], ["=22", "The University of Melbourne", "AU"], ["24", "University of Chicago", "US"], ["25", "Technical University of Munich", "DE"], ["26", "Fudan University", "CN"], ["27", "Princeton University", "US"], ["28", "The University of Sydney", "AU"], ["29", "Australian National University (ANU)", "AU"], ["30", "McGill University", "CA"], ["31", "Monash University", "AU"], ["32", "University of Toronto", "CA"], ["33", "The Hong Kong University of Science and Technology (HKUST)", "HK"], ["34", "Université PSL", "FR"], ["35", "The University of Edinburgh", "UK"], ["36", "Shanghai Jiao Tong University", "CN"], ["37", "King's College London", "UK"], ["38", "Seoul National University", "KR"], ["39", "The University of Tokyo", "JP"], ["=40", "The University of Manchester", "UK"], ["=40", "The University of Queensland", "AU"], ["42", "Yonsei University", "KR"], ["=43", "Columbia University", "US"], ["=43", "Institut Polytechnique de Paris", "FR"], ["=45", "Northwestern University", "US"], ["=45", "University of British Columbia", "CA"], ["47", "Zhejiang University", "CN"], ["48", "Delft University of Technology", "NL"], ["49", "University of California, Los Angeles (UCLA)", "US"], ["50", "The Hong Kong Polytechnic University (PolyU)", "HK"], ["51", "University of Michigan-Ann Arbor", "US"], ["=52", "City University of Hong Kong (CityUHK)", "HK"], ["=52", "Korea University", "KR"], ["54", "National Taiwan University", "TW"], ["55", "Carnegie Mellon University", "US"], ["56", "Universiti Malaya", "MY"], ["57", "University of Bristol", "UK"], ["58", "New York University (NYU)", "US"], ["59", "KU Leuven", "BE"], ["60", "University of Amsterdam", "NL"], ["61", "LMU Munich", "DE"], ["62", "London School of Economics (LSE)", "UK"], ["63", "KFUPM", "SA"], ["64", "Kyoto University", "JP"], ["65", "KAIST", "KR"], ["66", "Brown University", "US"], ["67", "The University of Auckland", "NZ"], ["=68", "University of Warwick", "UK"], ["=68", "University of Birmingham", "UK"], ["70", "Duke University", "US"], ["71", "Lund University", "SE"], ["72", "University of Texas at Austin", "US"], ["73", "Sorbonne University", "FR"], ["74", "University of Illinois Urbana-Champaign", "US"], ["75", "Trinity College Dublin", "IE"], ["76", "Université Paris-Saclay", "FR"], ["=77", "The University of Western Australia", "AU"], ["=77", "University of Leeds", "UK"], ["79", "Adelaide University", "AU"], ["80", "University of Glasgow", "UK"], ["81", "University of California, San Diego (UCSD)", "US"], ["=82", "KTH Royal Institute of Technology", "SE"], ["=82", "The University of Sheffield", "UK"], ["84", "Universidad de Buenos Aires", "AR"], ["85", "Durham University", "UK"], ["86", "Heidelberg University", "DE"], ["=87", "Politecnico di Milano", "IT"], ["=87", "University of Technology Sydney (UTS)", "AU"], ["=87", "Uppsala University", "SE"], ["=90", "Nanjing University", "CN"], ["=90", "University of Copenhagen", "DK"], ["=92", "Pennsylvania State University", "US"], ["=92", "University of Washington", "US"], ["94", "Boston University", "US"], ["95", "The University of Osaka", "JP"], ["96", "University of Alberta", "CA"], ["=97", "Institute of Science Tokyo", "JP"], ["=97", "University of Nottingham", "UK"], ["=98", "Freie Universität Berlin", "DE"], ["=98", "University of Zurich", "CH"], ["=100", "Purdue University", "US"], ["=100", "University College Dublin", "IE"]];
+const QC={"US": {"kk": "АҚШ", "ru": "США", "en": "USA"}, "UK": {"kk": "Ұлыбритания", "ru": "Великобритания", "en": "UK"}, "AU": {"kk": "Австралия", "ru": "Австралия", "en": "Australia"}, "CN": {"kk": "Қытай", "ru": "Китай", "en": "China"}, "HK": {"kk": "Гонконг", "ru": "Гонконг", "en": "Hong Kong"}, "KR": {"kk": "Оңтүстік Корея", "ru": "Южная Корея", "en": "South Korea"}, "JP": {"kk": "Жапония", "ru": "Япония", "en": "Japan"}, "FR": {"kk": "Франция", "ru": "Франция", "en": "France"}, "DE": {"kk": "Германия", "ru": "Германия", "en": "Germany"}, "CA": {"kk": "Канада", "ru": "Канада", "en": "Canada"}, "SE": {"kk": "Швеция", "ru": "Швеция", "en": "Sweden"}, "CH": {"kk": "Швейцария", "ru": "Швейцария", "en": "Switzerland"}, "SG": {"kk": "Сингапур", "ru": "Сингапур", "en": "Singapore"}, "NL": {"kk": "Нидерланд", "ru": "Нидерланды", "en": "Netherlands"}, "IE": {"kk": "Ирландия", "ru": "Ирландия", "en": "Ireland"}, "TW": {"kk": "Тайвань", "ru": "Тайвань", "en": "Taiwan"}, "SA": {"kk": "Сауд Арабиясы", "ru": "Саудовская Аравия", "en": "Saudi Arabia"}, "NZ": {"kk": "Жаңа Зеландия", "ru": "Новая Зеландия", "en": "New Zealand"}, "MY": {"kk": "Малайзия", "ru": "Малайзия", "en": "Malaysia"}, "IT": {"kk": "Италия", "ru": "Италия", "en": "Italy"}, "DK": {"kk": "Дания", "ru": "Дания", "en": "Denmark"}, "BE": {"kk": "Бельгия", "ru": "Бельгия", "en": "Belgium"}, "AR": {"kk": "Аргентина", "ru": "Аргентина", "en": "Argentina"}};
+let qc='all';
+function drawQS(){
+ const cnt={};QS.forEach(r=>cnt[r[2]]=(cnt[r[2]]||0)+1);
+ const cs=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]||L(QC[a]).localeCompare(L(QC[b])));
+ $('qsChips').innerHTML=['all',...cs].map(c=>`<button class="chip" data-qc="${c}" aria-pressed="${qc===c}">${c==='all'?u().all:L(QC[c])+' · '+cnt[c]}</button>`).join('');
+ const q=($('qq').value||'').toLowerCase();
+ const f=QS.filter(r=>(qc==='all'||r[2]===qc)&&(!q||r[1].toLowerCase().includes(q)||L(QC[r[2]]).toLowerCase().includes(q)));
+ const g=cs.filter(c=>f.some(r=>r[2]===c));
+ $('qsList').innerHTML=g.length?g.map(c=>{const l=f.filter(r=>r[2]===c);return `<div class="qc"><h3>${L(QC[c])}<small>${l.length}</small></h3><ol>${l.map(r=>`<li><span class="qr${parseInt(r[0].replace('=',''))<=10?' top':''}">${r[0]}</span><span>${esc(r[1])}</span></li>`).join('')}</ol></div>`}).join(''):`<div class="empty">${u().none}</div>`;
+}
+function drawAll(){drawQS();drawRes();drawFixed();drawAnn();drawEv();drawOp();drawProf();drawStats()}
+
+document.addEventListener('click',e=>{
+ const lb=e.target.closest('.lang button');if(lb){lang=lb.dataset.l;try{localStorage.setItem('lang',lang)}catch(x){}drawAll();return}
+ const qb=e.target.closest('[data-qc]');if(qb){qc=qb.dataset.qc;drawQS();return}
+ const fb=e.target.closest('[data-pf]');if(fb){pf=fb.dataset.pf;drawProf();return}
+ const ib=e.target.closest('[data-int]');if(ib){const k=ib.dataset.int;sel.has(k)?sel.delete(k):sel.add(k);drawProf();return}
+ const b=e.target.closest('.chip[data-k]');if(!b)return;st[b.dataset.k]=b.dataset.v;({ac:drawAnn,ec:drawEv,oc:drawOp})[b.dataset.k]()});
+$('q').addEventListener('input',e=>{st.q=e.target.value;drawAnn()});
+$('pq').addEventListener('input',drawProf);
+$('qq').addEventListener('input',drawQS);
+addEventListener('claude:export',e=>{
+ e.detail.setRows('#annList',ANN.map(a=>({'Date':a.d,'Title':L(a.t),'Category':L(C[a.c]),'Text':L(a.x),'Link':a.ln||''})));
+ e.detail.setRows('#evList',EV.map(v=>({'Date':v.d,'Time':v.tm,'Event':L(v.t),'Place':L(v.w),'Category':L(C[v.c]),'Description':L(v.x),'Links':[v.ln,v.ln2].filter(Boolean).join(' ')})));
+ e.detail.setRows('#profList',PROF.map(p=>{const[n,x,w,pr,co]=P(p);return{'Career':n,'Field':L(F[p.f]),'UNT subjects':L(S[p.s]),'What they do':x,'Where':w,'Pros':pr.join('; '),'Cons':co.join('; ')}}));
+ e.detail.setRows('#qsList',QS.map(r=>({'QS 2027':r[0],'University':r[1],'Country':L(QC[r[2]])})));
+ e.detail.setRows('#opList',OP.map(o=>({'Opportunity':L(o.t),'Category':L(C[o.c]),'For':L(o.who),'Deadline':o.dl||u().open,'Description':L(o.x)})));
+});
+drawAll();
+}
+</script>
+</body>
+</html>
